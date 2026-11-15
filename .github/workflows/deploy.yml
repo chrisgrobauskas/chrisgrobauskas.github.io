@@ -31,9 +31,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          submodules: recursive
           fetch-depth: 0
-          token: ${{ secrets.SUBMODULE_TOKEN }}
+
+      # Only the theme is needed to build. alignment/ is a private,
+      # editor-only submodule and is not checked out here.
+      - name: Checkout theme submodule
+        run: git submodule update --init --depth 1 themes/PaperMod
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3

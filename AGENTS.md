@@ -103,7 +103,7 @@ This creates a new post from `archetypes/blog.md` with pre-filled front matter a
 ## CI / deploy
 
 - GitHub Pages publishes from `public/` via GitHub Actions.
-- `.github/workflows/deploy.yml` checks out submodules, runs `hugo --minify`, copies CNAME, deploys.
+- `.github/workflows/deploy.yml` checks out the PaperMod submodule only (not `alignment/`), runs `hugo --minify`, copies CNAME, deploys.
 - PaperMod theme and alignment/ are git submodules — use `git submodule update --init --recursive` after clone.
 
 ## Guardrails
