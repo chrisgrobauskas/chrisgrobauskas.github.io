@@ -26,39 +26,42 @@
 <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
 <script>
   (function () {
-    // Detect PaperMod dark mode
-    var isDark = document.body.classList.contains("dark");
-    mermaid.initialize({
-      startOnLoad: true,
-      theme: isDark ? "dark" : "default",
-      securityLevel: "loose",
+    var diagrams = document.querySelectorAll(".mermaid");
+    if (!diagrams.length) return;
+
+    // Mermaid replaces each div's text with an SVG, so keep the original
+    // source for re-rendering when the theme changes.
+    diagrams.forEach(function (el) {
+      el.setAttribute("data-mermaid-src", el.textContent);
     });
 
-    // Re-initialize when theme toggles
-    var observer = new MutationObserver(function (mutations) {
-      mutations.forEach(function (m) {
-        if (m.attributeName === "class") {
-          var nowDark = document.body.classList.contains("dark");
-          mermaid.initialize({
-            startOnLoad: false,
-            theme: nowDark ? "dark" : "default",
-            securityLevel: "loose",
-          });
-          // Re-render existing diagrams
-          document.querySelectorAll(".mermaid").forEach(function (el) {
-            var svg = el.querySelector("svg");
-            if (svg) {
-              el.removeAttribute("data-processed");
-              svg.remove();
-            }
-          });
-          mermaid.init(undefined, ".mermaid");
-        }
+    function isDark() {
+      return document.body.classList.contains("dark");
+    }
+
+    function render(dark) {
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: dark ? "dark" : "default",
+        securityLevel: "loose",
       });
-    });
-    observer.observe(document.body, {
-      attributes: true,
-      attributeFilter: ["class"],
-    });
+      diagrams.forEach(function (el) {
+        el.removeAttribute("data-processed");
+        el.textContent = el.getAttribute("data-mermaid-src");
+      });
+      mermaid.run({ nodes: diagrams });
+    }
+
+    var currentDark = isDark();
+    render(currentDark);
+
+    // Re-render only when PaperMod's dark class actually flips
+    new MutationObserver(function () {
+      var nowDark = isDark();
+      if (nowDark !== currentDark) {
+        currentDark = nowDark;
+        render(nowDark);
+      }
+    }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
   })();
 </script>

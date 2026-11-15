@@ -2,5 +2,4 @@
 <div class="mermaid">
   for client-side rendering. The Mermaid JS library is loaded in
   extend_footer.html. */}}
-  <div class="mermaid">{{- .Inner | safeHTML -}}</div>
-</div>
+  <div class="mermaid">{{- .Inner | htmlEscape | safeHTML -}}</div>
