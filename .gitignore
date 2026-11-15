@@ -53,3 +53,6 @@ coverage/
 
 TODO.md
 .DS_Store
+
+# Claude Code local config
+.claude/
