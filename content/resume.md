@@ -2,7 +2,7 @@
 title: "Resume"
 description: "Chris Grobauskas"
 author: "Chris Grobauskas"
-date: "2026-02-22"
+date: "2026-11-15"
 layout: "single"
 ShowToc: false
 ---
@@ -21,14 +21,16 @@ ShowToc: false
 
 ##### 2024 - Present
 
-- Served as a core team member on enterprise claim system modernization, advising across interdisciplinary work streams spanning application development, data architecture, infrastructure, and leadership.
-- Co-led data modernization initiatives for the largest Property and Casualty (P&C) claim system in the world, determining data strategy for our migration while reducing risk and aligning updates to our core systems with business outcomes.
-- Worked with teams across the production claim system to improve high availability, performance, and operational readiness.
-- Pushed for consistent software engineering and data management practices across multiple teams, focusing on design quality and operational discipline.
-- Evaluated new products and drove proof-of-concepts, helping reduce risk in technical choices.
-- Resolved major production outages by coordinating rapid, multi-team troubleshooting efforts, minimizing downtime.
-- Explained technical tradeoffs and project progress to senior leadership so they could make informed decisions.
-- Mentored junior engineers and helped build a team culture where people learned from each other.
+Technical leader on the modernization of the largest Property and Casualty (P&C) claim system in the world, setting technical direction across multiple teams and influencing enterprise Mainframe strategy. Trusted advisor to management, senior staff, and principal engineers.
+
+- Co-led data modernization for the claim platform: set the data strategy for migrating business-critical claim data while core systems remain in production, sequencing changes to business outcomes and reducing migration risk.
+- Influenced the charter of a new quality engineering team: partnered with senior leaders to define its initial mandate and testing strategy to support both routine releases and the shift toward agent-driven development.
+- Selected for an enterprise virtual team that evaluates and prioritizes Mainframe modernization initiatives, contributing cross-platform depth to assess feasibility and risk.
+- Drove high availability, performance, and operational readiness improvements across the production claim system, including serving as a technical consultant on a WebSphere 8.5 to Liberty migration.
+- Established consistent software engineering and data management practices across teams, and championed platform improvements that extended beyond the claim system into the broader enterprise Mainframe environment.
+- Led product evaluations and proofs of concept to define tradeoffs for senior leadership so they could decide with confidence.
+- Incident leader for major production outages: coordinated multi-team response to restore service quickly and drove follow-up fixes to prevent recurrence.
+- Develop engineers and emerging technical leaders across teams outside my reporting line.
 
 ## Prior Experience
 
@@ -72,7 +74,7 @@ ShowToc: false
 
 - Led efforts to bring over 200 data flows to rest before conversion by driving discussions across multiple application teams to create a system-wide plan.
 - Contributed to the ECS Data Conversion Project by writing data extract jobs, identifying data quality issues, and proactively cleaning up data quality issues before migration.
-- Enhanced the legacy Claim Service Record (CSR) architecture to allow a read-only mode for safe access to pre-conversion data without training.
+- Enhanced the legacy Claim Service Record (CSR) architecture to allow a sandboxed, read-only mode after migration, so users could safely access pre-conversion data without retraining and the data could not be updated or leave the system.
 
 #### System Analyst
 
