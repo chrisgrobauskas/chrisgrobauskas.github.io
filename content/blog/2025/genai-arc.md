@@ -39,7 +39,7 @@ The promise comes with real peril, especially for agentic AI systems that connec
 
 Agentic GenAI has the same capabilities as malware for data exfiltration. The difference is intent: malware acts deliberately, while GenAI becomes a threat vector through prompt injection (tricking the model with malicious input), context poisoning (corrupting the data it reasons over), and hallucinations (confidently wrong output). 
 
-Simon Willison calls the combination of private data, untrusted content, and external system access the [the lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/).
+Simon Willison calls the combination of private data, untrusted content, and external system access [the lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/).
 
 
 The obvious response is that existing infosec controls ... network segmentation, least-privilege access, audit logging ... should provide a defense. For traditional deterministic software, they do, but GenAI agents are non-deterministic. The same input can produce different outputs, and an agent that behaves correctly a thousand times can fail unpredictably on the next run. 
@@ -65,6 +65,6 @@ What might an **Agent Access Test** look like?
 - [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) - reference for prompt injection, data poisoning, and related LLM threats
 - [Principles for Responsible Algorithmic Systems - ACM](https://www.acm.org/binaries/content/assets/public-policy/ustpc-approved-generative-ai-principles) - governance framework for algorithmic accountability, including the principle that organizations are responsible for decisions made by algorithms they use
 - [Human in the Loop](/blog/2023/human-in-the-loop/) - when AI decisions need human oversight and how to think about the audit trail
-- [Risk and Reversibility](/blog/2025/willing-to-fail/) - how to classify decisions before granting write access to automated systems
-- [The Constraint Test: When Code Generation Masks the Real Problem](/blog/2026/tool-creation/) - GenAI makes creating tools easier, which amplifies both the promise and the risk
+- [Willing to Fail](/blog/2025/willing-to-fail/) - how to classify decisions before granting write access to automated systems
+- [What Are You Solving?](/blog/2026/tool-creation/) - GenAI makes creating tools easier, which amplifies both the promise and the risk
 - [Where the Collapsed Lifecycle Breaks](/blog/2026/collapsed-lifecycle/) - what happens to production state when an AI-driven deployment goes wrong and why the blast radius is larger when it reaches data

@@ -9,7 +9,7 @@ tags:
   - Teams
 ---
 
-This is a two-part series on how software engineers and database teams work together effectively.
+Database Collaboration is a two-part series on how software engineers and database teams work together effectively.
 
 <!-- more -->
 

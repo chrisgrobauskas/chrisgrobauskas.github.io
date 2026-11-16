@@ -30,7 +30,7 @@ More often than not, they're the ones holding everything together.
 
 Modernization work has to have focus to make progress. Sometimes this can come across as the modernization work is more important than "keeping the wheels on." This could not be further from the truth.
 
-Timelines are tight and leaders have to prioritize and focus. But it is a costly mistake if we do not tap into the deep knowledge our Product Teams have. We must include teams supporting the current system in reviews and migration plans by seeking input and asking for where we are wrong. I've seen this work when modernization teams actively sought out the legacy team's input rather than treating them as an afterthought.
+Timelines are tight and leaders have to prioritize and focus. But it is a costly mistake if we do not tap into the deep knowledge our product teams have. We must include teams supporting the current system in reviews and migration plans by seeking input and asking for where we are wrong. I've seen this work when modernization teams actively sought out the legacy team's input rather than treating them as an afterthought.
 
 ## If You're Leading Modernization
 

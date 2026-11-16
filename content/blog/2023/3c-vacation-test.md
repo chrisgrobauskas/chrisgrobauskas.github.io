@@ -45,7 +45,7 @@ Team depth must include margin. If staffing is fixed, look at what you can autom
 
 ## Leave Them a Map
 
-Capability and confidence get you far, but neither survives an unfamiliar situation without documentation. The person covering for you should not have to guess who to call or what to do when something breaks at 2am.
+Capability and confidence get you far, but neither survives an unfamiliar situation without documentation. The person covering for you should not have to guess who to call or what to do when something breaks at 2 AM.
 
 Three things to prepare before you leave:
 

@@ -1,5 +1,5 @@
 ---
-title: Where the Collapsed Lifecycle Breaks
+title: "Where the Collapsed Lifecycle Breaks"
 description: "AI agents are collapsing the SDLC for code. But most deployments immediately affect state, opening a corruption window that no deployment strategy closes."
 author: "Chris Grobauskas"
 date: "2026-03-07"
@@ -92,7 +92,7 @@ The collaborative loop that works well in coding ... try something, observe the 
 
 ## Context Requires Stewardship
 
-In [The GenAI Arc](/blog/2025/genai-arc/), I argued that what makes agentic AI's blast radius larger than earlier automation is that it reaches data and systems, not just code. If you automate reasoning about a system, you also stop building mental models of it. The knowledge that comes from design reviews, reading code, and supporting systems in production doesn't transfer automatically. When a serious data issue eventually arrives, the human nominally in the loop may no longer have the context to fix it.
+In [The GenAI Arc](/blog/2025/genai-arc/), I argued that what makes agentic AI's blast radius larger than earlier automation is that it doesn't just query data ... it commands systems. If you automate reasoning about a system, you also stop building mental models of it. The knowledge that comes from design reviews, reading code, and supporting systems in production doesn't transfer automatically. When a serious data issue eventually arrives, the human nominally in the loop may no longer have the context to fix it.
 
 Recovery requires someone who owns the data ... not just the schema, but the meaning. Someone who knows which values are valid, which relationships must hold, and what downstream systems assume about consistency.
 
@@ -106,7 +106,7 @@ You can automate code generation. You can accelerate delivery. You can compress 
 
 - [The Software Development Lifecycle is Dead - Boris Tane](https://boristane.com/blog/the-software-development-lifecycle-is-dead/) - the original piece this post responds to
 - [Distributed Transactions](/blog/2025/transactions/) - transaction strategies and failure behavior across distributed systems
-- [The GenAI Arc](/blog/2025/genai-arc/) - why agentic AI's blast radius is larger when it reaches data, not just code
+- [The GenAI Arc](/blog/2025/genai-arc/) - why agentic AI's blast radius is larger when it commands systems, not just queries data
 - [Human in the Loop](/blog/2023/human-in-the-loop/) - why accountability requires a human reviewing and approving what ships
 - [Willing to Fail](/blog/2025/willing-to-fail/) - the reversibility test: know whether a change is reversible before you make it
 - [Bridging the Knowledge Chasm](/blog/2025/bridging-knowledge-chasm/) - what happens when institutional knowledge walks out the door

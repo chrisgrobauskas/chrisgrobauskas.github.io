@@ -51,7 +51,7 @@ The knowledge bridge is not nostalgia. It's how you reduce your bus factor befor
 
 If you manage teams that run critical systems, you can make this real:
 
-- **Name the risk.** Treat knowledge loss like an operational risk, not a HR event.
+- **Name the risk.** Treat knowledge loss like an operational risk, not an HR event.
 - **Start early.** Six months before retirement beats six weeks every time.
 - **Fund overlap explicitly.** If you don't create capacity, you'll get a "handoff" between incidents.
 - **Assign a successor.** Mentorship without an accountable learner is just talking.

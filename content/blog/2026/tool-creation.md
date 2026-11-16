@@ -1,5 +1,5 @@
 ---
-title: "What are you solving?"
+title: "What Are You Solving?"
 description: "Code generation can be a powerful tool or a code smell. Sometimes, it's both."
 author: "Chris Grobauskas"
 date: "2026-02-28"

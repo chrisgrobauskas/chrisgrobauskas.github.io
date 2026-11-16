@@ -45,7 +45,7 @@ Beyond transactions and indexes, there are a few practical skills worth building
 
 Try to make progress independently first. Most database issues aren't "database issues" ... they're application behavior running into rules enforced by the database. Primary keys and unique indexes blocking duplicates. Column data types blocking storing the wrong type or length of data. Locking enforcing isolation between concurrent transactions. Or maybe your insert is firing a trigger someone added to prevent orphaned rows in a related table.
 
-Start with the error itself. Look for an SQLSTATE/SQLCODE, error code, or constraint name. Those details usually tell you whether you're looking at syntax, permissions, data integrity, deadlocks, timeouts, or a resource limit. Both are easily searchable.
+Start with the error itself. Look for an SQLSTATE/SQLCODE, error code, or constraint name. Those details usually tell you whether you're looking at syntax, permissions, data integrity, deadlocks, timeouts, or a resource limit. All of them are easily searchable.
 
 Digging into errors will make you a better developer. You'll learn what's wrong with your code and how to avoid the same class of error next time. A team that investigates independently escalates less and resolves faster.
 
@@ -54,7 +54,7 @@ Digging into errors will make you a better developer. You'll learn what's wrong 
 If you need help, be a good reporter. Include:
 
 - **W**ho (ID)
-- **W**hat (full error message and SQL)
+- **W**hat (full error message, SQL, and anything that changed recently)
 - **W**hen (date/time in UTC)
 - **W**here (host and database name)
 

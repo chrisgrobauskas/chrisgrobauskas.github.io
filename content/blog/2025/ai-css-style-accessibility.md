@@ -35,7 +35,7 @@ When we give our AI assistant a specific target, an explicit constraint, and ver
 
 ## Why This Matters Beyond My Blog
 
-> **For decision-makers:** If your team uses AI to generate front-end code, the output may not meet accessibility standards. WCAG violations are not just a design preference; it's also a duty of care and in some jurisdictions a legal requirement. 
+> **For decision-makers:** If your team uses AI to generate front-end code, the output may not meet accessibility standards. Meeting WCAG is not just a design preference; it's also a duty of care and in some jurisdictions a legal requirement. 
 
 We should care whether all people can easily use our products. Someone needs to verify the output, and that someone needs to know what to check.
 
