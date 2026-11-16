@@ -103,14 +103,14 @@ a:hover {
 }
 
 /* Nav & header links stay clean */
-.nav a,
+.header-nav a,
 header a,
 .footer a,
 .breadcrumbs a,
 .post-entry a {
   text-decoration: none;
 }
-.nav a:hover,
+.header-nav a:hover,
 header a:hover,
 .footer a:hover,
 .breadcrumbs a:hover {

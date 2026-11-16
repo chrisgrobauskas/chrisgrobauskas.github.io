@@ -1,5 +1,5 @@
 baseURL = "https://www.grobauskas.com/"
-languageCode = "en-us"
+locale = "en-us"
 title = "One More Thing!"
 theme = "PaperMod"
 paginate = 10
