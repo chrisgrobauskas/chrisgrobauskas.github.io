@@ -1,0 +1,112 @@
+profile,evidence,source,kind,role_id,role_title,matched_title,matched_on
+Data Architect / Database Architect,title match,O*NET,occupation,15-1243.00,Database Architects,Data Architect,alternate title
+Data Architect / Database Architect,title match,O*NET,occupation,15-1243.00,Database Architects,Database Architect,alternate title
+Data Architect / Database Architect,title match,O*NET,occupation,15-1243.00,Database Architects,Database Architects,occupation title
+Data Architect / Database Architect,title match,O*NET,occupation,15-1243.00,Database Architects,Enterprise Data Architect,alternate title
+Data Architect / Database Architect,title match,ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,data architect,alternative label
+Data Architect / Database Architect,title match,ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,database architect,alternative label
+Data Architect / Database Architect,title match,SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Data Architect,example job title
+Data Architect / Database Architect,title match,SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Data architecture practitioners,role group
+Data Architect / Database Architect,title match,SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Enterprise Data Architect,example job title
+Data Architect / Database Architect,title match,SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Lead Data Architect,example job title
+Data Architect / Database Architect,title match,SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Master Data Architect,example job title
+Data Architect / Database Architect,title match,SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Senior Data Architect,example job title
+Data Architect / Database Architect,title match,SFIA,role group,data-and-analytics-role-family/data-engineering-practitioners,Data engineering practitioners,Cloud Data Architect,example job title
+Data Architect / Database Architect,title match,SFIA,skill job title,job-title/data-architect,Data Architect,Data Architect,skill job title
+Data Architect / Database Architect,title match,SFIA,skill job title,job-title/enterprise-data-architect,Enterprise Data Architect,Enterprise Data Architect,skill job title
+Data Designer / Modeler,title match,O*NET,occupation,15-1211.00,Computer Systems Analysts,Database Design Analyst,alternate title
+Data Designer / Modeler,title match,O*NET,occupation,15-1242.00,Database Administrators,Data Administrator (Data Admin),alternate title
+Data Designer / Modeler,title match,O*NET,occupation,15-1242.00,Database Administrators,Database Design Analyst,alternate title
+Data Designer / Modeler,title match,O*NET,occupation,15-1243.00,Database Architects,Data Modeler,alternate title
+Data Designer / Modeler,title match,O*NET,occupation,15-1243.00,Database Architects,Data Modeling Specialist,alternate title
+Data Designer / Modeler,title match,O*NET,occupation,15-1243.00,Database Architects,Database Design Analyst,alternate title
+Data Designer / Modeler,title match,O*NET,occupation,15-1243.00,Database Architects,Database Designer,alternate title
+Data Designer / Modeler,title match,O*NET,occupation,15-1243.00,Database Architects,Database Modeler,alternate title
+Data Designer / Modeler,title match,ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,data administrator,alternative label
+Data Designer / Modeler,title match,ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,data base designer,alternative label
+Data Designer / Modeler,title match,ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,data base designers,alternative label
+Data Designer / Modeler,title match,ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,data model designer,alternative label
+Data Designer / Modeler,title match,ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,database design engineer,alternative label
+Data Designer / Modeler,title match,ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,database designer,preferred label
+Data Designer / Modeler,title match,ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,database designers,alternative label
+Data Designer / Modeler,title match,ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database design specialist,alternative label
+Data Designer / Modeler,title match,SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Data Modeller,example job title
+Data Designer / Modeler,title match,SFIA,skill job title,job-title/data-administrator,Data Administrator,Data Administrator,skill job title
+Data Designer / Modeler,title match,SFIA,skill job title,job-title/data-modeler,Data modeler,Data modeler,skill job title
+Data Designer / Modeler,title match,SFIA,skill job title,job-title/data-modeller,Data Modeller,Data Modeller,skill job title
+Data Designer / Modeler,title match,SFIA,skill job title,job-title/data-modeller-us-data-modeler,Data Modeller (US: Data Modeler),Data Modeller (US: Data Modeler),skill job title
+Data Designer / Modeler,title match,SFIA,skill job title,job-title/data-modelling-specialist,Data Modelling Specialist,Data Modelling Specialist,skill job title
+Data Designer / Modeler,title match,SFIA,skill job title,job-title/database-designer,Database designer,Database designer,skill job title
+Database Developer,title match,O*NET,occupation,15-1242.00,Database Administrators,Database Developer,alternate title
+Database Developer,title match,O*NET,occupation,15-1242.00,Database Administrators,Database Programmer,alternate title
+Database Developer,title match,O*NET,occupation,15-1243.00,Database Architects,Database Developer,alternate title
+Database Developer,title match,O*NET,occupation,15-1243.00,Database Architects,Database Programmer,alternate title
+Database Developer,title match,O*NET,occupation,15-1251.00,Computer Programmers,Database Programmer,alternate title
+Database Developer,title match,ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,data base developer,alternative label
+Database Developer,title match,ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,data base developers,alternative label
+Database Developer,title match,ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database coder,alternative label
+Database Developer,title match,ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database developer,preferred label
+Database Developer,title match,ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database developers,alternative label
+Database Developer,title match,ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database development engineer,alternative label
+Database Developer,title match,ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database programmer,alternative label
+Database Developer,title match,SFIA,skill job title,job-title/database-developer,Database developer,Database developer,skill job title
+Database Engineer,title match,O*NET,occupation,15-1242.00,Database Administrators,Database Engineer,alternate title
+Database Engineer,title match,O*NET,occupation,15-1243.00,Database Architects,Database Engineer,alternate title
+Database Engineer,title match,SFIA,skill job title,job-title/cloud-database-engineer,Cloud database engineer,Cloud database engineer,skill job title
+Database Engineer,title match,SFIA,skill job title,job-title/database-engineer,Database Engineer,Database Engineer,skill job title
+Database Administrator (DBA),title match,O*NET,occupation,15-1242.00,Database Administrators,Database Administration Associate,alternate title
+Database Administrator (DBA),title match,O*NET,occupation,15-1242.00,Database Administrators,Database Administrator (DBA),alternate title
+Database Administrator (DBA),title match,O*NET,occupation,15-1242.00,Database Administrators,Database Administrators,occupation title
+Database Administrator (DBA),title match,O*NET,occupation,15-1242.00,Database Administrators,SQL DBA (Structured Query Language Database Administrator),alternate title
+Database Administrator (DBA),title match,ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,data base administrator,alternative label
+Database Administrator (DBA),title match,ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,data base administrators,alternative label
+Database Administrator (DBA),title match,ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,database administrator,preferred label
+Database Administrator (DBA),title match,ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,database administrators,alternative label
+Database Administrator (DBA),title match,SFIA,role group,data-and-analytics-role-family/data-operations-practitioners,Data operations practitioners,Cloud Database Administrator,example job title
+Database Administrator (DBA),title match,SFIA,role group,data-and-analytics-role-family/data-operations-practitioners,Data operations practitioners,Database Administrator,example job title
+Database Administrator (DBA),title match,SFIA,skill job title,job-title/database-administrator-dba,Database Administrator (DBA),Database Administrator (DBA),skill job title
+Database Administrator (DBA),title match,SFIA,skill job title,job-title/relational-database-administrator,Relational Database Administrator,Relational Database Administrator,skill job title
+Database Administrator (DBA),title match,SFIA,skill job title,job-title/sql-database-administrator,SQL Database Administrator,SQL Database Administrator,skill job title
+Database integration / migration / replication,title match,O*NET,occupation,15-1243.00,Database Architects,Data Integration Specialist,alternate title
+Database integration / migration / replication,title match,ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,data base integrator,alternative label
+Database integration / migration / replication,title match,ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,data base integrators,alternative label
+Database integration / migration / replication,title match,ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,data integrator,alternative label
+Database integration / migration / replication,title match,ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,database integrator,preferred label
+Database integration / migration / replication,title match,ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,database integrators,alternative label
+Database integration / migration / replication,title match,SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Data Integration Architect,example job title
+Database integration / migration / replication,title match,SFIA,skill job title,job-title/data-integration-engineer,Data Integration Engineer,Data Integration Engineer,skill job title
+Database integration / migration / replication,title match,SFIA,skill job title,job-title/data-integration-specialist,Data Integration Specialist,Data Integration Specialist,skill job title
+Database integration / migration / replication,title match,SFIA,skill job title,job-title/data-migration-engineer,Data Migration Engineer,Data Migration Engineer,skill job title
+Database integration / migration / replication,title match,SFIA,skill job title,job-title/database-migration-engineer,Database Migration Engineer,Database Migration Engineer,skill job title
+Database integration / migration / replication,title match,SFIA,skill job title,job-title/database-replication-engineer,Database Replication Engineer,Database Replication Engineer,skill job title
+Database Performance Analyst,related work,SFIA,skill job title,job-title/database-optimization-engineer,Database Optimization Engineer,Database Optimization Engineer,skill job title
+Database Performance Analyst,title match,SFIA,skill job title,job-title/database-performance-analyst,Database Performance Analyst,Database Performance Analyst,skill job title
+Database System Administrator (DBSA) / Database System Programmer,related work,O*NET,occupation,15-1242.00,Database Administrators,Database Management System Specialist (DBMS Specialist),alternate title
+Database System Administrator (DBSA) / Database System Programmer,related work,O*NET,occupation,15-1243.00,Database Architects,DBMS Specialist (Database Management System Specialist),alternate title
+Database System Administrator (DBSA) / Database System Programmer,related work,SFIA,skill job title,job-title/database-maintenance-engineer,Database Maintenance Engineer,Database Maintenance Engineer,skill job title
+Database System Administrator (DBSA) / Database System Programmer,related work,SFIA,skill job title,job-title/database-support-engineer,Database Support Engineer,Database Support Engineer,skill job title
+Database Reliability Engineer (DBRE / DBSRE),related work,O*NET,occupation,15-1242.00,Database Administrators,Data Recovery Planner,alternate title
+Database Reliability Engineer (DBRE / DBSRE),related work,O*NET,occupation,15-1243.00,Database Architects,Data Recovery Planner,alternate title
+Database Reliability Engineer (DBRE / DBSRE),related work,SFIA,skill job title,job-title/database-backup-and-recovery-specialist,Database Backup and Recovery Specialist,Database Backup and Recovery Specialist,skill job title
+Database Reliability Engineer (DBRE / DBSRE),related work,SFIA,skill job title,job-title/database-monitoring-specialist,Database Monitoring Specialist,Database Monitoring Specialist,skill job title
+Database Reliability Engineer (DBRE / DBSRE),related work,SFIA,skill job title,job-title/database-troubleshooting-specialist,Database Troubleshooting Specialist,Database Troubleshooting Specialist,skill job title
+Database Security Administrator,title match,O*NET,occupation,15-1242.00,Database Administrators,Cyber Database Administrator (Cyber DBA),alternate title
+Database Security Administrator,title match,O*NET,occupation,15-1242.00,Database Administrators,Database Security Administrator,alternate title
+Database Security Administrator,title match,SFIA,skill job title,job-title/database-access-manager,Database Access Manager,Database Access Manager,skill job title
+Database Security Administrator,title match,SFIA,skill job title,job-title/database-security-administrator,Database Security Administrator,Database Security Administrator,skill job title
+Data Engineer,title match,O*NET,occupation,15-1242.00,Database Administrators,Data Engineer,alternate title
+Data Engineer,title match,O*NET,occupation,15-1243.00,Database Architects,Data Engineer,alternate title
+Data Engineer,title match,SFIA,role group,data-and-analytics-role-family/data-engineering-practitioners,Data engineering practitioners,Cloud Data engineer,example job title
+Data Engineer,title match,SFIA,role group,data-and-analytics-role-family/data-engineering-practitioners,Data engineering practitioners,Data engineer,example job title
+Data Engineer,title match,SFIA,role group,data-and-analytics-role-family/data-engineering-practitioners,Data engineering practitioners,Data engineering practitioners,role group
+Data Engineer,title match,SFIA,skill job title,job-title/cloud-data-engineer,Cloud Data Engineer,Cloud Data Engineer,skill job title
+Data Engineer,title match,SFIA,skill job title,job-title/data-engineer,Data Engineer,Data Engineer,skill job title
+Data Engineer,title match,SFIA,skill job title,job-title/data-orchestration-engineer,Data Orchestration Engineer,Data Orchestration Engineer,skill job title
+Data Engineer,title match,SFIA,skill job title,job-title/data-pipeline-engineer,Data Pipeline Engineer,Data Pipeline Engineer,skill job title
+Data Platform / Data Operations Engineer,title match,O*NET,occupation,15-1299.08,Computer Systems Engineers/Architects,Data Platform Engineer,alternate title
+Data Platform / Data Operations Engineer,title match,SFIA,role group,data-and-analytics-role-family/data-operations-practitioners,Data operations practitioners,Data operations engineer,example job title
+Data Platform / Data Operations Engineer,title match,SFIA,role group,data-and-analytics-role-family/data-operations-practitioners,Data operations practitioners,Data operations practitioners,role group
+Data Platform / Data Operations Engineer,title match,SFIA,role group,data-and-analytics-role-family/data-operations-practitioners,Data operations practitioners,Data production engineer,example job title
+Data Platform / Data Operations Engineer,title match,SFIA,skill job title,job-title/data-infrastructure-engineer,Data Infrastructure Engineer,Data Infrastructure Engineer,skill job title
+Data Platform / Data Operations Engineer,title match,SFIA,skill job title,job-title/data-operations-engineer,Data Operations Engineer,Data Operations Engineer,skill job title
+Data Platform / Data Operations Engineer,title match,SFIA,skill job title,job-title/data-platform-engineer,Data Platform Engineer,Data Platform Engineer,skill job title

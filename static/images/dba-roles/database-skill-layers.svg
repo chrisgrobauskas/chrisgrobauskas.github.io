@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="380" viewBox="0 0 700 380" role="img" aria-labelledby="title desc">
+  <title id="title">What carries over from one database to another?</title>
+  <desc id="desc">Design skills carry over between platforms: keys, relationships, joins, most data types, and indexes. The tools and syntax change. On Db2 for z/OS you recover from image copies and logs, and a platform team installs Db2 and manages Mainframe storage. On PostgreSQL you restore a base backup and replay the logs, and a platform team runs the server and storage. On Aurora PostgreSQL you restore into a new cluster and point the applications at it, while AWS runs the infrastructure and you pick the size and settings.</desc>
+  <rect width="100%" height="100%" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#202827">
+    <text x="12" y="28" font-size="22">What carries over from one database to another?</text>
+    <text x="12" y="58">Design skills carry over: keys, relationships, joins, most data types, and indexes.</text>
+    <text x="12" y="82">The tools and syntax change. You still have to learn each platform.</text>
+    <g font-weight="bold">
+      <text x="12" y="122">Platform</text><text x="187" y="122">Recover to a point in time</text><text x="439" y="122">Infrastructure work</text>
+    </g>
+    <path d="M12 133 H688" stroke="#aab7b2"/>
+    <text x="12" y="163">Db2 for z/OS</text>
+    <text x="187" y="163">Recover from image copies</text><text x="187" y="185">and logs.</text>
+    <text x="439" y="163">A platform team installs Db2</text><text x="439" y="185">and manages Mainframe</text><text x="439" y="207">storage.</text>
+    <text x="12" y="248">PostgreSQL</text><text x="12" y="270">on premises</text>
+    <text x="187" y="248">Restore a base backup,</text><text x="187" y="270">then replay the logs.</text>
+    <text x="439" y="248">A platform team runs the</text><text x="439" y="270">server, storage, and</text><text x="439" y="292">PostgreSQL.</text>
+    <text x="12" y="333">Aurora</text><text x="12" y="355">PostgreSQL</text>
+    <text x="187" y="333">Restore into a new cluster,</text><text x="187" y="355">then point the apps at it.</text>
+    <text x="439" y="333">AWS runs the infrastructure.</text><text x="439" y="355">You pick the size and settings.</text>
+  </g>
+</svg>

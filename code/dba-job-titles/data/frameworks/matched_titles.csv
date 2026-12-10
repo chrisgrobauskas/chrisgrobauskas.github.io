@@ -1,0 +1,551 @@
+source,kind,role_id,role_title,matched_title,matched_on
+O*NET,occupation,11-3021.00,Computer and Information Systems Managers,Data Center Manager,alternate title
+O*NET,occupation,11-3021.00,Computer and Information Systems Managers,Data Operations Director,alternate title
+O*NET,occupation,11-3021.00,Computer and Information Systems Managers,Data Processing Manager,alternate title
+O*NET,occupation,11-3021.00,Computer and Information Systems Managers,Data Systems Manager,alternate title
+O*NET,occupation,11-9041.00,Architectural and Engineering Managers,Data Engineering Director,alternate title
+O*NET,occupation,11-9041.00,Architectural and Engineering Managers,Data Engineering Manager,alternate title
+O*NET,occupation,11-9121.01,Clinical Research Coordinators,Clinical Data Coordinator,alternate title
+O*NET,occupation,13-1081.02,Logistics Analysts,Supply Chain Data Analyst,alternate title
+O*NET,occupation,13-1111.00,Management Analysts,Health Information Management Data Analyst (HIM Data Analyst),alternate title
+O*NET,occupation,13-2011.00,Accountants and Auditors,Data Processing Auditor,alternate title
+O*NET,occupation,13-2099.01,Financial Quantitative Analysts,Data Analyst,alternate title
+O*NET,occupation,13-2099.04,"Fraud Examiners, Investigators and Analysts",Fraud Data Analyst,alternate title
+O*NET,occupation,15-1211.00,Computer Systems Analysts,Automatic Data Processing Planner (ADP Planner),alternate title
+O*NET,occupation,15-1211.00,Computer Systems Analysts,Data Processing Consultant,alternate title
+O*NET,occupation,15-1211.00,Computer Systems Analysts,Data Processing Systems Analyst,alternate title
+O*NET,occupation,15-1211.00,Computer Systems Analysts,Data Processing Systems Consultant,alternate title
+O*NET,occupation,15-1211.00,Computer Systems Analysts,Data Processing Systems Project Planner,alternate title
+O*NET,occupation,15-1211.00,Computer Systems Analysts,Database Analyst,alternate title
+O*NET,occupation,15-1211.00,Computer Systems Analysts,Database Design Analyst,alternate title
+O*NET,occupation,15-1211.00,Computer Systems Analysts,EDI Analyst (Electronic Data Exchange Analyst),alternate title
+O*NET,occupation,15-1211.01,Health Informatics Specialists,Healthcare Data Analyst,alternate title
+O*NET,occupation,15-1212.00,Information Security Analysts,Automatic Data Processing Systems Security Specialist (ADP Systems Security),alternate title
+O*NET,occupation,15-1212.00,Information Security Analysts,Data Security Analyst,alternate title
+O*NET,occupation,15-1212.00,Information Security Analysts,Database Security Expert,alternate title
+O*NET,occupation,15-1212.00,Information Security Analysts,Supervisory Control and Data Acquisition Security Analyst (SCADA Security Analyst),alternate title
+O*NET,occupation,15-1221.00,Computer and Information Research Scientists,Machine Learning Data Scientist,alternate title
+O*NET,occupation,15-1231.00,Computer Network Support Specialists,Network Data Specialist,alternate title
+O*NET,occupation,15-1232.00,Computer User Support Specialists,Automatic Data Processing Customer Liaison (ADP Customer Liaison),alternate title
+O*NET,occupation,15-1241.00,Computer Network Architects,Data Communications Analyst,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Automatic Data Processing Planner (ADP Planner),alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Cyber Database Administrator (Cyber DBA),alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Data Administrator (Data Admin),alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Data Engineer,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Data Management Associate,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Data Management IT Specialist (Data Management Information Technology Specialist),alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Data Miner,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Data Recovery Planner,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Data Security Administrator,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Data Storage Specialist,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Administration Associate,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Administration Manager,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Administrator (DBA),alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Administrators,occupation title
+O*NET,occupation,15-1242.00,Database Administrators,Database Analyst,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Coordinator,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Design Analyst,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Developer,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Engineer,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Management System Specialist (DBMS Specialist),alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Manager,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Programmer,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Security Administrator,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Software Technician (Database Software Tech),alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Specialist,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Technician (Database Tech),alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Database Tester,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Databases Computer Consultant,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Databases Software Consultant,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Development and Database Administration Manager,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,Internet Database Specialist,alternate title
+O*NET,occupation,15-1242.00,Database Administrators,SQL DBA (Structured Query Language Database Administrator),alternate title
+O*NET,occupation,15-1243.00,Database Architects,ADP Planner (Automatic Data Processing Planner),alternate title
+O*NET,occupation,15-1243.00,Database Architects,Big Data Architect,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Big Data Engineer,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Analyst,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Architect,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Engineer,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Governance Analyst,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Integration Specialist,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Management IT Specialist (Data Management Information Technology Specialist),alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Manager,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Miner,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Modeler,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Modeling Specialist,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Officer,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Privacy Officer,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Recovery Planner,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Storage Specialist,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Warehouse Architect,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Warehouse Programmer,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Data Warehousing Engineer,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Analyst,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Architect,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Architects,occupation title
+O*NET,occupation,15-1243.00,Database Architects,Database Computer Consultant,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Consultant,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Design Analyst,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Designer,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Developer,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Engineer,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Manager,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Modeler,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Programmer,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Software Consultant,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Software Tech (Database Software Technician),alternate title
+O*NET,occupation,15-1243.00,Database Architects,Database Specialist,alternate title
+O*NET,occupation,15-1243.00,Database Architects,DBMS Specialist (Database Management System Specialist),alternate title
+O*NET,occupation,15-1243.00,Database Architects,Enterprise Data Architect,alternate title
+O*NET,occupation,15-1243.00,Database Architects,Internet Database Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Big Data Engineer,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Integrity Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Management Engineer,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Management Manager,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Management Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Migration Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Quality Analyst,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Storage Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Warehouse Analyst,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Warehouse Developer,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Warehouse Engineer,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,"Data Warehouse ETL Developer (Data Warehouse Extract, Transform, and Load Developer)",alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Warehouse Programmer,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Warehouse Solution Architect,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Warehouse Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Warehousing Engineer,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Warehousing Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Data Warehousing Specialists,occupation title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Database Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,IT Data Specialist (Information Technology Data Specialist),alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Product Data Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Provider Data Specialist,alternate title
+O*NET,occupation,15-1243.01,Data Warehousing Specialists,Research Data Specialist,alternate title
+O*NET,occupation,15-1251.00,Computer Programmers,Database Programmer,alternate title
+O*NET,occupation,15-1252.00,Software Developers,EDP System Engineer (Electronic Data Processing System Engineer),alternate title
+O*NET,occupation,15-1253.00,Software Quality Assurance Analysts and Testers,Data Modeler,alternate title
+O*NET,occupation,15-1299.00,"Computer Occupations, All Other",Data Center Operator,alternate title
+O*NET,occupation,15-1299.00,"Computer Occupations, All Other",Data Center Technician,alternate title
+O*NET,occupation,15-1299.02,Geographic Information Systems Technologists and Technicians,GIS Data Administrator (Geographic Information Systems Data Administrator),alternate title
+O*NET,occupation,15-1299.02,Geographic Information Systems Technologists and Technicians,GIS Data Specialist (Geographic Information Systems Data Specialist),alternate title
+O*NET,occupation,15-1299.02,Geographic Information Systems Technologists and Technicians,GIS Database Administrator (Geographic Information Systems Database Administrator),alternate title
+O*NET,occupation,15-1299.05,Information Security Engineers,Security Data Scientist,alternate title
+O*NET,occupation,15-1299.08,Computer Systems Engineers/Architects,Data Platform Engineer,alternate title
+O*NET,occupation,15-1299.09,Information Technology Project Managers,Data Center Product Director,alternate title
+O*NET,occupation,15-1299.09,Information Technology Project Managers,Database Administration Project Manager,alternate title
+O*NET,occupation,15-1299.09,Information Technology Project Managers,Database Development Project Manager,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Data Analyst,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Data Analyst Specialist,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Data Analytics Specialist,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Data Coordinator,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Data Engineer,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Data Manager,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Data Modeler,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Data Science Specialist,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Data Specialist,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Data Support Specialist,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Database Analyst,alternate title
+O*NET,occupation,15-2041.00,Statisticians,Statistical Data Analyst,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Analyst,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Analytic Scientist,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Analytics Scientist,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Analytics Specialist,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Architect,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Consultant,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Economist,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Engineer,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Management Scientist,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Mining Analyst,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Modeler,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Quality Analyst,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Science Engineer,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Science Intern,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Data Scientists,occupation title
+O*NET,occupation,15-2051.00,Data Scientists,Data Specialist,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Machine Learning Data Scientist,alternate title
+O*NET,occupation,15-2051.00,Data Scientists,Marketing Data Scientist,alternate title
+O*NET,occupation,15-2051.01,Business Intelligence Analysts,Analytical Data Miner,alternate title
+O*NET,occupation,15-2051.01,Business Intelligence Analysts,Business Data Analyst,alternate title
+O*NET,occupation,15-2051.01,Business Intelligence Analysts,Business Database Analyst,alternate title
+O*NET,occupation,15-2051.01,Business Intelligence Analysts,Data Analyst,alternate title
+O*NET,occupation,15-2051.01,Business Intelligence Analysts,EDI Analyst (Electronic Data Interchange Analyst),alternate title
+O*NET,occupation,15-2051.01,Business Intelligence Analysts,Marketing Database Analyst,alternate title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Clinical Data Abstractor,alternate title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Clinical Data Analyst,alternate title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Clinical Data Coordinator,alternate title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Clinical Data Management Director (CDM Director),alternate title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Clinical Data Management Manager (CDM Manager),alternate title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Clinical Data Manager,alternate title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Clinical Data Managers,occupation title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Clinical Trials Data Coordinator,alternate title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Data Coordinator,alternate title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Data Deliverables Manager,alternate title
+O*NET,occupation,15-2051.02,Clinical Data Managers,Data Management Manager,alternate title
+O*NET,occupation,15-2099.01,Bioinformatics Technicians,Bioinformatics Data Analyst,alternate title
+O*NET,occupation,15-2099.01,Bioinformatics Technicians,Field Data Technician (Field Data Tech),alternate title
+O*NET,occupation,17-1021.00,Cartographers and Photogrammetrists,Data Mapper,alternate title
+O*NET,occupation,17-2071.00,Electrical Engineers,SCADA Engineer (Supervisory Control and Data Acquisition Engineer),alternate title
+O*NET,occupation,17-2199.10,Wind Energy Engineers,SCADA Engineer (Supervisory Control and Data Acquisition),alternate title
+O*NET,occupation,17-3021.00,Aerospace Engineering and Operations Technologists and Technicians,Data Acquisition Technician,alternate title
+O*NET,occupation,17-3021.00,Aerospace Engineering and Operations Technologists and Technicians,Flight Data Technician,alternate title
+O*NET,occupation,17-3021.00,Aerospace Engineering and Operations Technologists and Technicians,Flight Test Data Acquisition Technician,alternate title
+O*NET,occupation,17-3027.00,Mechanical Engineering Technologists and Technicians,Engineering Data Analyst,alternate title
+O*NET,occupation,19-1029.01,Bioinformatics Scientists,Data Analyst,alternate title
+O*NET,occupation,19-2021.00,Atmospheric and Space Scientists,Ocean Monitoring and Data Assimilation Scientist,alternate title
+O*NET,occupation,19-2042.00,"Geoscientists, Except Hydrologists and Geographers",Mud Logging Data Analyst,alternate title
+O*NET,occupation,19-3022.00,Survey Researchers,Data Analyst,alternate title
+O*NET,occupation,19-3022.00,Survey Researchers,Data Collection Specialist,alternate title
+O*NET,occupation,19-3022.00,Survey Researchers,Data Collector,alternate title
+O*NET,occupation,19-3022.00,Survey Researchers,Field Data Collector,alternate title
+O*NET,occupation,19-3022.00,Survey Researchers,Retail Data Collector,alternate title
+O*NET,occupation,19-3099.01,Transportation Planners,Transportation Data Programs Manager,alternate title
+O*NET,occupation,19-4012.01,Precision Agriculture Technicians,GPS Field Data Collector (Global Positioning System Field Data Collector),alternate title
+O*NET,occupation,19-4013.00,Food Science Technicians,Data Control Assistant,alternate title
+O*NET,occupation,19-4061.00,Social Science Research Assistants,Data Analyst,alternate title
+O*NET,occupation,19-4061.00,Social Science Research Assistants,Research Data Analyst,alternate title
+O*NET,occupation,19-4099.00,"Life, Physical, and Social Science Technicians, All Other",Data Reduction Technician,alternate title
+O*NET,occupation,19-4099.01,Quality Control Analysts,Data Quality Analyst,alternate title
+O*NET,occupation,23-2093.00,"Title Examiners, Abstractors, and Searchers",Data Abstractor,alternate title
+O*NET,occupation,25-4012.00,Curators,Data Curator,alternate title
+O*NET,occupation,27-3023.00,"News Analysts, Reporters, and Journalists",Data Journalist,alternate title
+O*NET,occupation,29-9021.00,Health Information Technologists and Medical Registrars,Clinical Data Specialist,alternate title
+O*NET,occupation,29-9021.00,Health Information Technologists and Medical Registrars,Data Integrity Specialist,alternate title
+O*NET,occupation,29-9021.00,Health Information Technologists and Medical Registrars,Health Data Analyst,alternate title
+O*NET,occupation,29-9021.00,Health Information Technologists and Medical Registrars,Healthcare Data Analyst,alternate title
+O*NET,occupation,29-9021.00,Health Information Technologists and Medical Registrars,MDS Coordinator (Minimum Data Set Coordinator),alternate title
+O*NET,occupation,29-9021.00,Health Information Technologists and Medical Registrars,Medical Data Analyst,alternate title
+O*NET,occupation,31-9094.00,Medical Transcriptionists,Data Transcriber,alternate title
+O*NET,occupation,33-3021.06,Intelligence Analysts,Data Intel Analyst (Data Intelligence Analyst),alternate title
+O*NET,occupation,41-4011.00,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",EDP Systems Sales Representative (Electronic Data Processing Systems Sales Representative),alternate title
+O*NET,occupation,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Data Control Clerk Supervisor,alternate title
+O*NET,occupation,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Data Entry Supervisor,alternate title
+O*NET,occupation,43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Data Processing Supervisor,alternate title
+O*NET,occupation,43-3011.00,Bill and Account Collectors,Data Collector,alternate title
+O*NET,occupation,43-4111.00,"Interviewers, Except Eligibility and Loan",Data Collection Assistant,alternate title
+O*NET,occupation,43-4111.00,"Interviewers, Except Eligibility and Loan",Data Collector,alternate title
+O*NET,occupation,43-5061.00,"Production, Planning, and Expediting Clerks",Data Processing Control Clerk,alternate title
+O*NET,occupation,43-5111.00,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",Data Collector,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Capture Clerk,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Capture Specialist,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Coder Operator,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Collection Associate,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Collector,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Assistant,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Associate,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Clerk,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Coordinator,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Email Processor,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Keyers,occupation title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Machine Operator,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Operator,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Representative,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Specialist,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Entry Technician,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Input Clerk,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Keyer,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Processing Clerk,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Processor,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Transcriber,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Data Typist,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Field Data Collector,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Medical Data Entry Clerk,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Micro Computer Data Processor,alternate title
+O*NET,occupation,43-9021.00,Data Entry Keyers,Retail Data Collector,alternate title
+O*NET,occupation,43-9022.00,Word Processors and Typists,Data Transcriber,alternate title
+O*NET,occupation,43-9061.00,"Office Clerks, General",Data Examination Clerk,alternate title
+O*NET,occupation,43-9081.00,Proofreaders and Copy Markers,Data Examination Clerk,alternate title
+O*NET,occupation,43-9081.00,Proofreaders and Copy Markers,Data Reviewer,alternate title
+O*NET,occupation,43-9111.00,Statistical Assistants,Customer Data Technician (Customer Data Tech),alternate title
+O*NET,occupation,43-9111.00,Statistical Assistants,Data Analysis Assistant,alternate title
+O*NET,occupation,43-9111.00,Statistical Assistants,Data Analysis Clerk,alternate title
+O*NET,occupation,43-9111.00,Statistical Assistants,Data Compiler,alternate title
+O*NET,occupation,43-9111.00,Statistical Assistants,Data Editing Clerk,alternate title
+O*NET,occupation,43-9111.00,Statistical Assistants,Data Technical Specialist,alternate title
+O*NET,occupation,43-9111.00,Statistical Assistants,Data Technician (Data Tech),alternate title
+O*NET,occupation,43-9111.00,Statistical Assistants,Survey Data Technician (Survey Data Tech),alternate title
+O*NET,occupation,43-9199.00,"Office and Administrative Support Workers, All Other",Data Transcriber,alternate title
+O*NET,occupation,49-2011.00,"Computer, Automated Teller, and Office Machine Repairers",Data Processing Equipment Repairer,alternate title
+O*NET,occupation,49-2022.00,"Telecommunications Equipment Installers and Repairers, Except Line Installers",Data Communications Technician (Data Communications Tech),alternate title
+O*NET,occupation,49-2094.00,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",Data Acquisition Technician,alternate title
+O*NET,occupation,49-2094.00,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",SCADA Technician (Supervisory Control and Data Acquisition Technician),alternate title
+O*NET,occupation,51-8031.00,Water and Wastewater Treatment Plant and System Operators,SCADA Operator (Supervisory Control and Data Acquisition Operator),alternate title
+O*NET,occupation,51-8099.01,Biofuels Processing Technicians,Biofuels Data Scientist,alternate title
+O*NET,occupation,55-1015.00,Command and Control Center Officers,Naval Tactical Data System--Combat Information Center Officer,alternate title
+O*NET,occupation,55-1015.00,Command and Control Center Officers,"Naval Tactical Data System--Combat Information Center Watch Officer, Carrier Controlled Approach Controller",alternate title
+O*NET,occupation,55-1015.00,Command and Control Center Officers,"Naval Tactical Data System--Combat Information Center Watch Officer, General",alternate title
+O*NET,occupation,55-1015.00,Command and Control Center Officers,"Operations Officer, Afloat (Naval Tactical Data Systems)",alternate title
+O*NET,occupation,55-3014.00,Artillery and Missile Crew Members,Field Artillery Automated Tactical Data System Specialist,alternate title
+ESCO,occupation,4be03a63-0423-4e50-acbf-aec405bb0741,aeronautical information service officer,aeronautical data service officer,alternative label
+ESCO,occupation,f470b785-643c-46f9-8b31-6085427ab7b8,aeronautical information specialist,aeronautical data specialist,alternative label
+ESCO,occupation,591c5063-69ce-4551-ba60-e2304111130f,aviation data communications manager,aviation data communications  specialist,alternative label
+ESCO,occupation,591c5063-69ce-4551-ba60-e2304111130f,aviation data communications manager,aviation data communications consultant,alternative label
+ESCO,occupation,591c5063-69ce-4551-ba60-e2304111130f,aviation data communications manager,aviation data communications contractor,alternative label
+ESCO,occupation,591c5063-69ce-4551-ba60-e2304111130f,aviation data communications manager,aviation data communications manager,preferred label
+ESCO,occupation,591c5063-69ce-4551-ba60-e2304111130f,aviation data communications manager,aviation data communications officer,alternative label
+ESCO,occupation,591c5063-69ce-4551-ba60-e2304111130f,aviation data communications manager,aviation sector data manager,alternative label
+ESCO,occupation,591c5063-69ce-4551-ba60-e2304111130f,aviation data communications manager,data communications manager in aviation,alternative label
+ESCO,occupation,4e4a1aa1-ca53-406e-9ca6-889d4621a0ed,big data archive librarian,big data archive librarian,preferred label
+ESCO,occupation,68d973df-bf10-4bf7-9a1b-fbd9f604b9db,bioinformatics scientist,data scientist,alternative label
+ESCO,occupation,30ca97f4-a4fd-4189-a781-ac08f6b09b78,call centre analyst,assistant data analyst,alternative label
+ESCO,occupation,30ca97f4-a4fd-4189-a781-ac08f6b09b78,call centre analyst,CRM data analyst,alternative label
+ESCO,occupation,30ca97f4-a4fd-4189-a781-ac08f6b09b78,call centre analyst,customer data analyst,alternative label
+ESCO,occupation,30ca97f4-a4fd-4189-a781-ac08f6b09b78,call centre analyst,graduate data analyst,alternative label
+ESCO,occupation,30ca97f4-a4fd-4189-a781-ac08f6b09b78,call centre analyst,IT data analyst,alternative label
+ESCO,occupation,30ca97f4-a4fd-4189-a781-ac08f6b09b78,call centre analyst,marketing data analyst,alternative label
+ESCO,occupation,30ca97f4-a4fd-4189-a781-ac08f6b09b78,call centre analyst,sales data analyst,alternative label
+ESCO,occupation,30ca97f4-a4fd-4189-a781-ac08f6b09b78,call centre analyst,senior data analyst,alternative label
+ESCO,occupation,30ca97f4-a4fd-4189-a781-ac08f6b09b78,call centre analyst,trainee data analyst,alternative label
+ESCO,occupation,e297ec12-4712-40a4-ad98-ba004cacb205,chief data officer,chief data officer,preferred label
+ESCO,occupation,e297ec12-4712-40a4-ad98-ba004cacb205,chief data officer,chief data officers,alternative label
+ESCO,occupation,bc659adc-f42c-4ef6-89fe-fd030033f446,cosmologist,cosmology data scientist,alternative label
+ESCO,occupation,d3edb8f8-3a06-47a0-8fb9-9b212c006aa2,data analyst,data analyst,preferred label
+ESCO,occupation,d3edb8f8-3a06-47a0-8fb9-9b212c006aa2,data analyst,data analysts,alternative label
+ESCO,occupation,d3edb8f8-3a06-47a0-8fb9-9b212c006aa2,data analyst,data storage analyst,alternative label
+ESCO,occupation,d3edb8f8-3a06-47a0-8fb9-9b212c006aa2,data analyst,data warehouse analyst,alternative label
+ESCO,occupation,d3edb8f8-3a06-47a0-8fb9-9b212c006aa2,data analyst,data warehousing analyst,alternative label
+ESCO,occupation,9729c0f3-c9bc-482e-ac59-a82ec3b67ba3,data centre operator,data center administrator,alternative label
+ESCO,occupation,9729c0f3-c9bc-482e-ac59-a82ec3b67ba3,data centre operator,data centre employee,alternative label
+ESCO,occupation,9729c0f3-c9bc-482e-ac59-a82ec3b67ba3,data centre operator,data centre operator,preferred label
+ESCO,occupation,9729c0f3-c9bc-482e-ac59-a82ec3b67ba3,data centre operator,data centre operators,alternative label
+ESCO,occupation,6353b3e8-e8f2-4ecb-b230-186927139892,data entry clerk,data entry clerk,preferred label
+ESCO,occupation,6353b3e8-e8f2-4ecb-b230-186927139892,data entry clerk,data entry clerks,alternative label
+ESCO,occupation,6353b3e8-e8f2-4ecb-b230-186927139892,data entry clerk,data entry inspector,alternative label
+ESCO,occupation,6353b3e8-e8f2-4ecb-b230-186927139892,data entry clerk,data entry officer,alternative label
+ESCO,occupation,6353b3e8-e8f2-4ecb-b230-186927139892,data entry clerk,data entry operator,alternative label
+ESCO,occupation,6353b3e8-e8f2-4ecb-b230-186927139892,data entry clerk,data steward,alternative label
+ESCO,occupation,6353b3e8-e8f2-4ecb-b230-186927139892,data entry clerk,data-entry clerk,alternative label
+ESCO,occupation,6353b3e8-e8f2-4ecb-b230-186927139892,data entry clerk,data-entry clerks,alternative label
+ESCO,occupation,6353b3e8-e8f2-4ecb-b230-186927139892,data entry clerk,data-entry officer,alternative label
+ESCO,occupation,af355ac4-dd89-44df-99a6-bba70202d6fe,data entry supervisor,data control clerk supervisor,alternative label
+ESCO,occupation,af355ac4-dd89-44df-99a6-bba70202d6fe,data entry supervisor,data entry clerks supervisor,alternative label
+ESCO,occupation,af355ac4-dd89-44df-99a6-bba70202d6fe,data entry supervisor,data entry coordinator,alternative label
+ESCO,occupation,af355ac4-dd89-44df-99a6-bba70202d6fe,data entry supervisor,data entry supervisor,preferred label
+ESCO,occupation,af355ac4-dd89-44df-99a6-bba70202d6fe,data entry supervisor,data processing coordinator,alternative label
+ESCO,occupation,af355ac4-dd89-44df-99a6-bba70202d6fe,data entry supervisor,data processing supervisor,alternative label
+ESCO,occupation,af355ac4-dd89-44df-99a6-bba70202d6fe,data entry supervisor,data records supervisor,alternative label
+ESCO,occupation,7086d0ca-1e77-4690-89c9-7ed1a0478fa3,data quality specialist,data integrity officer,alternative label
+ESCO,occupation,7086d0ca-1e77-4690-89c9-7ed1a0478fa3,data quality specialist,data integrity specialist,alternative label
+ESCO,occupation,7086d0ca-1e77-4690-89c9-7ed1a0478fa3,data quality specialist,data quality expert,alternative label
+ESCO,occupation,7086d0ca-1e77-4690-89c9-7ed1a0478fa3,data quality specialist,data quality officer,alternative label
+ESCO,occupation,7086d0ca-1e77-4690-89c9-7ed1a0478fa3,data quality specialist,data quality specialist,preferred label
+ESCO,occupation,7086d0ca-1e77-4690-89c9-7ed1a0478fa3,data quality specialist,data quality specialists,alternative label
+ESCO,occupation,258e46f9-0075-4a2e-adae-1ff0477e0f30,data scientist,data engineer,alternative label
+ESCO,occupation,258e46f9-0075-4a2e-adae-1ff0477e0f30,data scientist,data expert,alternative label
+ESCO,occupation,258e46f9-0075-4a2e-adae-1ff0477e0f30,data scientist,data research scientist,alternative label
+ESCO,occupation,258e46f9-0075-4a2e-adae-1ff0477e0f30,data scientist,data scientist,preferred label
+ESCO,occupation,258e46f9-0075-4a2e-adae-1ff0477e0f30,data scientist,data scientists,alternative label
+ESCO,occupation,258e46f9-0075-4a2e-adae-1ff0477e0f30,data scientist,research data scientist,alternative label
+ESCO,occupation,1562c7a3-c7d9-419d-b9b6-db26610bcf84,data warehouse designer,data warehouse architect,alternative label
+ESCO,occupation,1562c7a3-c7d9-419d-b9b6-db26610bcf84,data warehouse designer,data warehouse designer,preferred label
+ESCO,occupation,1562c7a3-c7d9-419d-b9b6-db26610bcf84,data warehouse designer,data warehouse developer,alternative label
+ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,data administrator,alternative label
+ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,data base administrator,alternative label
+ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,data base administrators,alternative label
+ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,data manager,alternative label
+ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,database administrator,preferred label
+ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,database administrators,alternative label
+ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,database configurator,alternative label
+ESCO,occupation,8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,database manager,alternative label
+ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,data architect,alternative label
+ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,data base designer,alternative label
+ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,data base designers,alternative label
+ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,data model designer,alternative label
+ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,database architect,alternative label
+ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,database design engineer,alternative label
+ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,database designer,preferred label
+ESCO,occupation,8d9ec84d-cf2d-4179-87bc-335cda54a427,database designer,database designers,alternative label
+ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,data base developer,alternative label
+ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,data base developers,alternative label
+ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database coder,alternative label
+ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database design specialist,alternative label
+ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database developer,preferred label
+ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database developers,alternative label
+ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database development engineer,alternative label
+ESCO,occupation,b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,database programmer,alternative label
+ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,data base integrator,alternative label
+ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,data base integrators,alternative label
+ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,data integrator,alternative label
+ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,database development specialist,alternative label
+ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,database integrator,preferred label
+ESCO,occupation,3d190639-90f8-4402-b1b3-a104a17e0d67,database integrator,database integrators,alternative label
+ESCO,occupation,608edf30-fe37-4ae5-bdd1-2d3a8fd347bd,flight test engineer,flight test data engineer,alternative label
+ESCO,occupation,9af8907f-56a7-4170-83b1-3c6ba0997cfa,geographic information systems specialist,GIS data specialist,alternative label
+ESCO,occupation,fb3f5f35-e6f7-4168-aef2-e4dfb7f2a3ee,geology technician,geophysical data technician,alternative label
+ESCO,occupation,35553663-deab-4d9a-bf22-15c1625d28e8,ICT intelligent systems designer,"linked data engineer, intelligent systems developer",alternative label
+ESCO,occupation,f0ca39a8-1e30-487c-95f9-ef2d5e734adc,ICT operations manager,data processing manager,alternative label
+ESCO,occupation,f0ca39a8-1e30-487c-95f9-ef2d5e734adc,ICT operations manager,ICT data processing manager,alternative label
+ESCO,occupation,f0ca39a8-1e30-487c-95f9-ef2d5e734adc,ICT operations manager,IT data processing manager,alternative label
+ESCO,occupation,e6800524-eec2-4c33-af0e-6f36d1d679bc,instrumentation engineer,supervisory control and data acquisition engineer,alternative label
+ESCO,occupation,812c217d-32b7-4f6a-9faf-993d3577ac7f,knowledge engineer,linked data engineer,alternative label
+ESCO,occupation,2bdf0696-776c-47e6-9259-6460af224dac,meter reader,metering data analyst,alternative label
+ESCO,occupation,2bdf0696-776c-47e6-9259-6460af224dac,meter reader,metering data reader,alternative label
+ESCO,occupation,2bdf0696-776c-47e6-9259-6460af224dac,meter reader,smart meter data reader,alternative label
+ESCO,occupation,11833a96-fc27-4b03-a53d-892ac891a2bb,production engineering technician,data collection technician,alternative label
+ESCO,occupation,ac8b3cd1-a127-4e6a-8208-5cfcf7111955,statistician,statistical data analyst,alternative label
+ESCO,occupation,22f86890-f68b-402f-a711-3e6df4913271,typist,data entry typist,alternative label
+SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Chief Data Architect,example job title
+SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Data Architect,example job title
+SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Data architecture practitioners,role group
+SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Data Integration Architect,example job title
+SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Data Modeller,example job title
+SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Enterprise Data Architect,example job title
+SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Lead Data Architect,example job title
+SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Master Data Architect,example job title
+SFIA,role group,architecture-role-family/data-architecture-practitioners,Data architecture practitioners,Senior Data Architect,example job title
+SFIA,role group,architecture-role-family/enterprise-architecture-practitioners,Enterprise architecture practitioners,Data Architect,example job title
+SFIA,role group,data-and-analytics-role-family/data-analytics-practitioners,Data analytics practitioners,Data analyst,example job title
+SFIA,role group,data-and-analytics-role-family/data-analytics-practitioners,Data analytics practitioners,Data analytics practitioners,role group
+SFIA,role group,data-and-analytics-role-family/data-analytics-practitioners,Data analytics practitioners,Data insights specialist,example job title
+SFIA,role group,data-and-analytics-role-family/data-engineering-practitioners,Data engineering practitioners,Cloud Data Architect,example job title
+SFIA,role group,data-and-analytics-role-family/data-engineering-practitioners,Data engineering practitioners,Cloud Data engineer,example job title
+SFIA,role group,data-and-analytics-role-family/data-engineering-practitioners,Data engineering practitioners,Data engineer,example job title
+SFIA,role group,data-and-analytics-role-family/data-engineering-practitioners,Data engineering practitioners,Data engineering practitioners,role group
+SFIA,role group,data-and-analytics-role-family/data-governance-practitioners,Data governance practitioners,Chief Data Steward,example job title
+SFIA,role group,data-and-analytics-role-family/data-governance-practitioners,Data governance practitioners,Data Compliance Manager,example job title
+SFIA,role group,data-and-analytics-role-family/data-governance-practitioners,Data governance practitioners,Data Governance Manager,example job title
+SFIA,role group,data-and-analytics-role-family/data-governance-practitioners,Data governance practitioners,Data governance practitioners,role group
+SFIA,role group,data-and-analytics-role-family/data-governance-practitioners,Data governance practitioners,Data Policy Manager,example job title
+SFIA,role group,data-and-analytics-role-family/data-governance-practitioners,Data governance practitioners,Data Quality Manager,example job title
+SFIA,role group,data-and-analytics-role-family/data-governance-practitioners,Data governance practitioners,Data Steward,example job title
+SFIA,role group,data-and-analytics-role-family/data-governance-practitioners,Data governance practitioners,Head of Data Governance,example job title
+SFIA,role group,data-and-analytics-role-family/data-governance-practitioners,Data governance practitioners,Lead Data Governance Manager,example job title
+SFIA,role group,data-and-analytics-role-family/data-governance-practitioners,Data governance practitioners,Senior Data Steward,example job title
+SFIA,role group,data-and-analytics-role-family/data-operations-practitioners,Data operations practitioners,Cloud Database Administrator,example job title
+SFIA,role group,data-and-analytics-role-family/data-operations-practitioners,Data operations practitioners,Data operations engineer,example job title
+SFIA,role group,data-and-analytics-role-family/data-operations-practitioners,Data operations practitioners,Data operations practitioners,role group
+SFIA,role group,data-and-analytics-role-family/data-operations-practitioners,Data operations practitioners,Data production engineer,example job title
+SFIA,role group,data-and-analytics-role-family/data-operations-practitioners,Data operations practitioners,Database Administrator,example job title
+SFIA,role group,data-and-analytics-role-family/data-science-practitioners,Data science practitioners,Data analyst,example job title
+SFIA,role group,data-and-analytics-role-family/data-science-practitioners,Data science practitioners,Data science practitioners,role group
+SFIA,role group,data-and-analytics-role-family/data-science-practitioners,Data science practitioners,Data scientist,example job title
+SFIA,role group,data-and-analytics-role-family/data-science-practitioners,Data science practitioners,Lead data scientist,example job title
+SFIA,role group,data-and-analytics-role-family/performance-analysis-practitioners,Performance analysis practitioners,Data Analyst (Performance),example job title
+SFIA,role group,human-resource-and-workforce-management-role-family/workforce-planning-practitioners,Workforce planning practitioners,Workforce Data Analyst,example job title
+SFIA,role group,service-management-role-family/service-operations-practitioners,Service operations practitioners,Service Data Analyst,example job title
+SFIA,role group,technology-executive-role-family/chief-data-officer,Chief Data Officer,Chief Data and Analytics Officer,example job title
+SFIA,role group,technology-executive-role-family/chief-data-officer,Chief Data Officer,Chief Data Officer,role group
+SFIA,role group,technology-executive-role-family/chief-data-officer,Chief Data Officer,Director of Data,example job title
+SFIA,role group,technology-executive-role-family/chief-data-officer,Chief Data Officer,Head of Data,example job title
+SFIA,role group,technology-executive-role-family/chief-data-officer,Chief Data Officer,Head of Data and Analytics,example job title
+SFIA,role group,technology-executive-role-family/chief-data-officer,Chief Data Officer,VP of Data,example job title
+SFIA,skill job title,job-title/ai-and-data-ethics-trainer,AI and Data Ethics Trainer,AI and Data Ethics Trainer,skill job title
+SFIA,skill job title,job-title/ai-and-data-policy-advisor,AI and Data Policy Advisor,AI and Data Policy Advisor,skill job title
+SFIA,skill job title,job-title/ai-and-data-privacy-officer,AI and Data Privacy Officer,AI and Data Privacy Officer,skill job title
+SFIA,skill job title,job-title/ai-and-data-protection-officer,AI and Data Protection Officer,AI and Data Protection Officer,skill job title
+SFIA,skill job title,job-title/big-data-analyst,Big Data Analyst,Big Data Analyst,skill job title
+SFIA,skill job title,job-title/big-data-engineer,Big data engineer,Big data engineer,skill job title
+SFIA,skill job title,job-title/big-data-specialist,Big Data Specialist,Big Data Specialist,skill job title
+SFIA,skill job title,job-title/cloud-data-engineer,Cloud Data Engineer,Cloud Data Engineer,skill job title
+SFIA,skill job title,job-title/cloud-database-engineer,Cloud database engineer,Cloud database engineer,skill job title
+SFIA,skill job title,job-title/data-administrator,Data Administrator,Data Administrator,skill job title
+SFIA,skill job title,job-title/data-analyst,Data Analyst,Data Analyst,skill job title
+SFIA,skill job title,job-title/data-analytics-specialist,Data analytics specialist,Data analytics specialist,skill job title
+SFIA,skill job title,job-title/data-annotation-specialist,Data Annotation Specialist,Data Annotation Specialist,skill job title
+SFIA,skill job title,job-title/data-architect,Data Architect,Data Architect,skill job title
+SFIA,skill job title,job-title/data-archiving-specialist,Data archiving specialist,Data archiving specialist,skill job title
+SFIA,skill job title,job-title/data-archivist,Data Archivist,Data Archivist,skill job title
+SFIA,skill job title,job-title/data-asset-manager,Data Asset Manager,Data Asset Manager,skill job title
+SFIA,skill job title,job-title/data-centre-architect-us-data-center-architect,Data Centre Architect (US: Data Center Architect),Data Centre Architect (US: Data Center Architect),skill job title
+SFIA,skill job title,job-title/data-centre-capacity-manager-us-data-center-capacity-manager,Data Centre Capacity Manager (US: Data Center Capacity Manager),Data Centre Capacity Manager (US: Data Center Capacity Manager),skill job title
+SFIA,skill job title,job-title/data-centre-manager,Data centre manager,Data centre manager,skill job title
+SFIA,skill job title,job-title/data-centre-operations-manager-us-data-center-operations-manager,Data Centre Operations Manager (US: Data Center Operations Manager),Data Centre Operations Manager (US: Data Center Operations Manager),skill job title
+SFIA,skill job title,job-title/data-classification-lead,Data Classification Lead,Data Classification Lead,skill job title
+SFIA,skill job title,job-title/data-collection-specialist,Data collection specialist,Data collection specialist,skill job title
+SFIA,skill job title,job-title/data-compliance-officer,Data Compliance Officer,Data Compliance Officer,skill job title
+SFIA,skill job title,job-title/data-engineer,Data Engineer,Data Engineer,skill job title
+SFIA,skill job title,job-title/data-ethics-officer,Data Ethics Officer,Data Ethics Officer,skill job title
+SFIA,skill job title,job-title/data-governance-consultant,Data Governance Consultant,Data Governance Consultant,skill job title
+SFIA,skill job title,job-title/data-governance-officer,Data Governance Officer,Data Governance Officer,skill job title
+SFIA,skill job title,job-title/data-governance-specialist,Data Governance Specialist,Data Governance Specialist,skill job title
+SFIA,skill job title,job-title/data-infrastructure-engineer,Data Infrastructure Engineer,Data Infrastructure Engineer,skill job title
+SFIA,skill job title,job-title/data-insights-analyst,Data insights analyst,Data insights analyst,skill job title
+SFIA,skill job title,job-title/data-insights-manager,Data Insights Manager,Data Insights Manager,skill job title
+SFIA,skill job title,job-title/data-insights-specialist,Data Insights Specialist,Data Insights Specialist,skill job title
+SFIA,skill job title,job-title/data-integration-engineer,Data Integration Engineer,Data Integration Engineer,skill job title
+SFIA,skill job title,job-title/data-integration-specialist,Data Integration Specialist,Data Integration Specialist,skill job title
+SFIA,skill job title,job-title/data-integrity-specialist,Data Integrity Specialist,Data Integrity Specialist,skill job title
+SFIA,skill job title,job-title/data-labelling-specialist,Data Labelling Specialist,Data Labelling Specialist,skill job title
+SFIA,skill job title,job-title/data-lifecycle-manager,Data Lifecycle Manager,Data Lifecycle Manager,skill job title
+SFIA,skill job title,job-title/data-management-consultant,Data Management Consultant,Data Management Consultant,skill job title
+SFIA,skill job title,job-title/data-management-lead,Data Management Lead,Data Management Lead,skill job title
+SFIA,skill job title,job-title/data-management-software-administrator,Data management software administrator,Data management software administrator,skill job title
+SFIA,skill job title,job-title/data-management-specialist,Data Management Specialist,Data Management Specialist,skill job title
+SFIA,skill job title,job-title/data-manager,Data Manager,Data Manager,skill job title
+SFIA,skill job title,job-title/data-mapping-analyst,Data Mapping Analyst,Data Mapping Analyst,skill job title
+SFIA,skill job title,job-title/data-migration-engineer,Data Migration Engineer,Data Migration Engineer,skill job title
+SFIA,skill job title,job-title/data-modeler,Data modeler,Data modeler,skill job title
+SFIA,skill job title,job-title/data-modeller,Data Modeller,Data Modeller,skill job title
+SFIA,skill job title,job-title/data-modeller-us-data-modeler,Data Modeller (US: Data Modeler),Data Modeller (US: Data Modeler),skill job title
+SFIA,skill job title,job-title/data-modelling-specialist,Data Modelling Specialist,Data Modelling Specialist,skill job title
+SFIA,skill job title,job-title/data-operations-engineer,Data Operations Engineer,Data Operations Engineer,skill job title
+SFIA,skill job title,job-title/data-orchestration-engineer,Data Orchestration Engineer,Data Orchestration Engineer,skill job title
+SFIA,skill job title,job-title/data-pipeline-engineer,Data Pipeline Engineer,Data Pipeline Engineer,skill job title
+SFIA,skill job title,job-title/data-platform-engineer,Data Platform Engineer,Data Platform Engineer,skill job title
+SFIA,skill job title,job-title/data-policy-manager,Data Policy Manager,Data Policy Manager,skill job title
+SFIA,skill job title,job-title/data-presentation-specialist,Data presentation specialist,Data presentation specialist,skill job title
+SFIA,skill job title,job-title/data-privacy-officer,Data privacy officer,Data privacy officer,skill job title
+SFIA,skill job title,job-title/data-processing-engineer,Data Processing Engineer,Data Processing Engineer,skill job title
+SFIA,skill job title,job-title/data-processing-specialist,Data Processing Specialist,Data Processing Specialist,skill job title
+SFIA,skill job title,job-title/data-protection-manager,Data protection manager,Data protection manager,skill job title
+SFIA,skill job title,job-title/data-protection-officer,Data Protection Officer,Data Protection Officer,skill job title
+SFIA,skill job title,job-title/data-protection-officer-dpo,Data protection officer (DPO),Data protection officer (DPO),skill job title
+SFIA,skill job title,job-title/data-quality-analyst,Data Quality Analyst,Data Quality Analyst,skill job title
+SFIA,skill job title,job-title/data-quality-assurance-analyst,Data Quality Assurance Analyst,Data Quality Assurance Analyst,skill job title
+SFIA,skill job title,job-title/data-quality-engineer,Data Quality Engineer,Data Quality Engineer,skill job title
+SFIA,skill job title,job-title/data-quality-manager,Data Quality Manager,Data Quality Manager,skill job title
+SFIA,skill job title,job-title/data-retention-specialist,Data retention specialist,Data retention specialist,skill job title
+SFIA,skill job title,job-title/data-science-consultant,Data Science Consultant,Data Science Consultant,skill job title
+SFIA,skill job title,job-title/data-science-developer,Data Science Developer,Data Science Developer,skill job title
+SFIA,skill job title,job-title/data-science-lead,Data Science Lead,Data Science Lead,skill job title
+SFIA,skill job title,job-title/data-science-manager,Data Science Manager,Data Science Manager,skill job title
+SFIA,skill job title,job-title/data-scientist,Data Scientist,Data Scientist,skill job title
+SFIA,skill job title,job-title/data-security-analyst,Data security analyst,Data security analyst,skill job title
+SFIA,skill job title,job-title/data-solutions-architect,Data solutions architect,Data solutions architect,skill job title
+SFIA,skill job title,job-title/data-standardisation-officer,Data Standardisation Officer,Data Standardisation Officer,skill job title
+SFIA,skill job title,job-title/data-steward,Data Steward,Data Steward,skill job title
+SFIA,skill job title,job-title/data-storage-manager,Data Storage Manager,Data Storage Manager,skill job title
+SFIA,skill job title,job-title/data-storytelling-expert,Data storytelling expert,Data storytelling expert,skill job title
+SFIA,skill job title,job-title/data-strategist,Data Strategist,Data Strategist,skill job title
+SFIA,skill job title,job-title/data-strategy-lead,Data Strategy Lead,Data Strategy Lead,skill job title
+SFIA,skill job title,job-title/data-systems-developer,Data Systems Developer,Data Systems Developer,skill job title
+SFIA,skill job title,job-title/data-visualisation-architect,Data visualisation architect,Data visualisation architect,skill job title
+SFIA,skill job title,job-title/data-visualisation-consultant,Data visualisation consultant,Data visualisation consultant,skill job title
+SFIA,skill job title,job-title/data-visualisation-developer,Data visualisation developer,Data visualisation developer,skill job title
+SFIA,skill job title,job-title/data-visualisation-specialist,Data visualisation specialist,Data visualisation specialist,skill job title
+SFIA,skill job title,job-title/data-visualisation-specialist-us-data-visualization-specialist,Data Visualisation Specialist (US: Data Visualization Specialist),Data Visualisation Specialist (US: Data Visualization Specialist),skill job title
+SFIA,skill job title,job-title/data-visualization-consultant-us,Data visualization consultant (US),Data visualization consultant (US),skill job title
+SFIA,skill job title,job-title/data-visualization-developer-us,Data visualization developer (US),Data visualization developer (US),skill job title
+SFIA,skill job title,job-title/data-visualization-specialist,Data Visualization Specialist,Data Visualization Specialist,skill job title
+SFIA,skill job title,job-title/data-visualization-specialist-us,Data visualization specialist (US),Data visualization specialist (US),skill job title
+SFIA,skill job title,job-title/data-warehouse-architect,Data warehouse architect,Data warehouse architect,skill job title
+SFIA,skill job title,job-title/data-warehouse-developer,Data Warehouse Developer,Data Warehouse Developer,skill job title
+SFIA,skill job title,job-title/data-warehouse-engineer,Data Warehouse Engineer,Data Warehouse Engineer,skill job title
+SFIA,skill job title,job-title/database-access-manager,Database Access Manager,Database Access Manager,skill job title
+SFIA,skill job title,job-title/database-administrator-dba,Database Administrator (DBA),Database Administrator (DBA),skill job title
+SFIA,skill job title,job-title/database-analyst,Database analyst,Database analyst,skill job title
+SFIA,skill job title,job-title/database-backup-and-recovery-specialist,Database Backup and Recovery Specialist,Database Backup and Recovery Specialist,skill job title
+SFIA,skill job title,job-title/database-configuration-manager,Database Configuration Manager,Database Configuration Manager,skill job title
+SFIA,skill job title,job-title/database-consultant,Database consultant,Database consultant,skill job title
+SFIA,skill job title,job-title/database-designer,Database designer,Database designer,skill job title
+SFIA,skill job title,job-title/database-developer,Database developer,Database developer,skill job title
+SFIA,skill job title,job-title/database-engineer,Database Engineer,Database Engineer,skill job title
+SFIA,skill job title,job-title/database-maintenance-engineer,Database Maintenance Engineer,Database Maintenance Engineer,skill job title
+SFIA,skill job title,job-title/database-migration-engineer,Database Migration Engineer,Database Migration Engineer,skill job title
+SFIA,skill job title,job-title/database-monitoring-specialist,Database Monitoring Specialist,Database Monitoring Specialist,skill job title
+SFIA,skill job title,job-title/database-operations-manager,Database Operations Manager,Database Operations Manager,skill job title
+SFIA,skill job title,job-title/database-optimization-engineer,Database Optimization Engineer,Database Optimization Engineer,skill job title
+SFIA,skill job title,job-title/database-performance-analyst,Database Performance Analyst,Database Performance Analyst,skill job title
+SFIA,skill job title,job-title/database-replication-engineer,Database Replication Engineer,Database Replication Engineer,skill job title
+SFIA,skill job title,job-title/database-security-administrator,Database Security Administrator,Database Security Administrator,skill job title
+SFIA,skill job title,job-title/database-support-engineer,Database Support Engineer,Database Support Engineer,skill job title
+SFIA,skill job title,job-title/database-troubleshooting-specialist,Database Troubleshooting Specialist,Database Troubleshooting Specialist,skill job title
+SFIA,skill job title,job-title/enterprise-data-architect,Enterprise Data Architect,Enterprise Data Architect,skill job title
+SFIA,skill job title,job-title/financial-data-analyst,Financial Data Analyst,Financial Data Analyst,skill job title
+SFIA,skill job title,job-title/forensic-data-analyst,Forensic Data Analyst,Forensic Data Analyst,skill job title
+SFIA,skill job title,job-title/market-data-analyst,Market Data Analyst,Market Data Analyst,skill job title
+SFIA,skill job title,job-title/master-data-manager,Master Data Manager,Master Data Manager,skill job title
+SFIA,skill job title,job-title/relational-database-administrator,Relational Database Administrator,Relational Database Administrator,skill job title
+SFIA,skill job title,job-title/service-database-administrator,Service database administrator,Service database administrator,skill job title
+SFIA,skill job title,job-title/sql-database-administrator,SQL Database Administrator,SQL Database Administrator,skill job title
+SFIA,skill job title,job-title/strategic-data-analyst,Strategic Data Analyst,Strategic Data Analyst,skill job title

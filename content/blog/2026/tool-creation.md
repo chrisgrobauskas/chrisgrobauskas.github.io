@@ -28,9 +28,9 @@ What made it good, though, was twofold: it solved a real problem, and the abstra
 
 ## Complicated: Miniature Languages
 
-I have also worked with a more complicated version of code generation. One earlier, homegrown tool I worked with generated scripts and JCLs. The tool was implemented as a domain-specific language, and it did solve problems. 
+I have also worked with a more complicated version of code generation. One earlier, homegrown tool I worked with generated scripts and JCLs. The tool was implemented as a domain-specific language. It did solve problems. 
 
-Structurally, it was a custom language interpreter written in REXX and built to run as an editor macro. REXX is a scripting language common on Mainframes, and text editor macros let you automate tasks within ISPF Edit (the Mainframe's primary text editor).
+Structurally, it was a custom language interpreter written in REXX and built to run as an editor macro. REXX is a scripting language common on Mainframes. Text editor macros let you automate tasks within ISPF Edit (the Mainframe's primary text editor).
 
 It was, however, very complicated to use. The implementation was an entire miniature language packed into one file, with difficult-to-read syntax.
 
@@ -71,7 +71,7 @@ Before you build a new internal tool, ask what problem you are actually solving.
 > 
 > If you cannot remove the constraint, don't make multiple tools to solve the same problem.
 
-Both the JCL template engine and the REXX code generator attempted to solve the same problem: environment-specific configuration. The JCL template engine was the first, and it was the easier one to use. A fair question is why someone would build a second tool instead of extending the first. The honest answer is that the teams who needed the solution were not the teams who owned the existing tool, and their priorities did not overlap enough to align on one approach. That is a common pattern in large organizations.
+Both the JCL template engine and the REXX code generator attempted to solve the same problem: environment-specific configuration. The JCL template engine was the first. It was the easier one to use. A fair question is why someone would build a second tool instead of extending the first. The honest answer is that the teams who needed the solution were not the teams who owned the existing tool. Their priorities did not overlap enough to align on one approach. That is a common pattern in large organizations.
 
 It would have made more sense to enhance the tool everyone already understood to manage the complexity across multiple environments.
 
@@ -83,3 +83,7 @@ Code generation is a lever. Point it at the right problem and it multiplies your
 
 - [Template processor - Wikipedia](https://en.wikipedia.org/wiki/Template_processor) - the pattern behind configuration-as-code tools
 - [Tragedy of the commons - Wikipedia](https://en.wikipedia.org/wiki/Tragedy_of_the_commons) - the classic shared-resource problem, inverted when everyone builds their own tool
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

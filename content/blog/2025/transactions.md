@@ -12,7 +12,7 @@ tags:
 ---
 
 
-Transactions in a single database are well-understood. Transactions across databases, queues, and external services are not. The failure modes are different, the guarantees are weaker, and the abstractions your framework provides often hide what's actually happening.
+Transactions in a single database are well-understood. Transactions across databases, queues, and external services are not. The failure modes are different. The guarantees are weaker. The abstractions your framework provides often hide what's actually happening.
 
 <!-- more -->
 
@@ -20,9 +20,9 @@ Transactions in a single database are well-understood. Transactions across datab
 
 - Rollback means everything is undone: Not for external calls or side effects.
 - It's all or nothing: Only if a single system is involved. Across databases and queues, you need [two-phase commit (2PC)](https://martinfowler.com/articles/patterns-of-distributed-systems/two-phase-commit.html), compensating transactions, or robust retry.
-- 2PC is better: 2PC means simpler code but requires full protocol support from all participants. The coordinator is also a single point of failure, and under failure conditions it holds locks across all participating systems until the outcome is resolved. That's why the industry has largely moved away from it in loosely coupled distributed systems. Inside controlled boundaries where the platform supports the protocol natively, the tradeoffs look very different.
+- 2PC is better: 2PC means simpler code but requires full protocol support from all participants. The coordinator is also a single point of failure. Under failure conditions, it holds locks across all participating systems until the outcome is resolved. That's why the industry has largely moved away from it in loosely coupled distributed systems. Inside controlled boundaries where the platform supports the protocol natively, the tradeoffs look very different.
 - Compensating transactions are better: While they reduce coupling, they also require significantly more error handling and introduce eventual consistency. For some business workflows, compensation carries real risk ... you can't un-notify a customer. If a payment already went out, all you can do is issue a stop payment, which looks to the customer like you don't know what you're doing.
-- Sagas are simple: The [saga pattern](https://microservices.io/patterns/data/saga.html) (choreography or orchestration) gives you a structured way to coordinate compensating transactions across services. But sagas trade atomicity for availability. Every step needs a defined rollback path, and failure handling must be explicit and tested, which means more coding and testing for the same outcomes.
+- Sagas are simple: The [saga pattern](https://microservices.io/patterns/data/saga.html) (choreography or orchestration) gives you a structured way to coordinate compensating transactions across services. But sagas trade atomicity for availability. Every step needs a defined rollback path. Failure handling must be explicit and tested, which means more coding and testing for the same outcomes.
 - Nested transactions are simple: Nope. They cause unexpected locking and failure behavior. In longer-lived codebases they often surprise engineers who do not know they are there.
 
 ## What Engineers Should Focus On
@@ -34,7 +34,7 @@ Transactions in a single database are well-understood. Transactions across datab
 - Keep transactions fast and small to reduce [database contention](/blog/2023/database-contention/) and locking issues.
 - Pick the strategy that fits your system. 2PC works well inside controlled boundaries. Compensating transactions and sagas work better across independently deployed services. Eventual consistency is acceptable for some use cases and unacceptable for others. Know which situation you're in.
 
-> Your transaction strategy defines your failure behavior. Pick it deliberately, test the failure modes, and design the boundaries between different strategies with the same care you give the strategies themselves.
+> Your transaction strategy defines your failure behavior. Pick it deliberately and test the failure modes. Design the boundaries between different strategies with the same care you give the strategies themselves.
 
 ## Bottom Line
 
@@ -47,4 +47,8 @@ The strategy you choose for distributed transactions shapes your system's failur
 - [Transactional Outbox - microservices.io](https://microservices.io/patterns/data/transactional-outbox.html) - reliable side-effect handling
 - [Database Contention Is an Application Problem](/blog/2023/database-contention/) - why deadlocks and timeouts trace back to application design
 - [Where the Collapsed Lifecycle Breaks](/blog/2026/collapsed-lifecycle/) - how corruption propagates when a bad deployment writes to shared state, and why a code rollback doesn't undo the writes
-<!-- - [Microservices and Microliths](/blog/2026/microservices/) - how these tradeoffs play out in architectural decisions -->
+<!-- - [Microservices and Modular Monoliths](/blog/2026/microservices/) - how these tradeoffs play out in architectural decisions -->
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

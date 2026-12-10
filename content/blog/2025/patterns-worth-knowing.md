@@ -63,3 +63,7 @@ Three questions before you commit to a pattern:
 - [Circuit Breaker Pattern](https://martinfowler.com/bliki/CircuitBreaker.html) - Martin Fowler's explanation of circuit breakers in distributed systems
 - [How the Guinness Brewery Invented the t-test](https://www.scientificamerican.com/article/how-the-guinness-brewery-invented-the-most-important-statistical-method-in/) - the story of William Sealy Gosset and impact-driven statistics
 - [Microservices Patterns](https://microservices.io/patterns/index.html) - catalog of patterns for distributed systems
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

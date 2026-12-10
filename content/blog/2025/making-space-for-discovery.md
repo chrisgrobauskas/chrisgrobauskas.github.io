@@ -59,3 +59,7 @@ You don't have to be perfect. The goal of a spike is often "horseshoes and hand 
 - [Feature Toggles - Pete Hodgson, Martin Fowler](https://martinfowler.com/articles/feature-toggles.html) - a practical guide to feature flags for safe deployments
 - [A/B Testing - Wikipedia](https://en.wikipedia.org/wiki/A/B_testing) - controlled experiments for comparing outcomes
 - [Blue-Green Deployment - Martin Fowler](https://martinfowler.com/bliki/BlueGreenDeployment.html) - zero-downtime releases by running two production environments
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

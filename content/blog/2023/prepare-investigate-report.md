@@ -3,15 +3,16 @@ title: "Prepare, Investigate, Report"
 description: "A framework for working with your database team: show up prepared, debug independently, and report with evidence. (Database Collaboration, Part 1)"
 author: "Chris Grobauskas"
 date: "2023-12-02"
-updated: "2026-03-07"
+updated: "2026-11-25"
 tags:
   - Database
+  - Database Collaboration
   - Teams
 ---
 
 If your "database ticket" says "it's slow" or "it timed out," you're not asking for help ... you're asking someone else to guess.
 
-I've watched good database engineers (DBAs) lose days to vague reports that are basically "something happened" with a request for help. Not because teams are careless, but because nobody taught them what DBAs actually need to investigate: the query, the error, the timing, and the context.
+I've watched good database administrators (DBAs) lose days to vague reports that are basically "something happened" with a request for help. Not because teams are careless, but because nobody taught them what DBAs actually need to investigate: the query, the error, the timing, and the context.
 
 DBAs want to be helpful. But their expertise is best used when developers can solve common issues independently and escalate the non-obvious ones with enough evidence to act.
 
@@ -23,7 +24,7 @@ DBAs want to be helpful. But their expertise is best used when developers can so
 
 I think about working with database teams as a simple framework: **Prepare, Investigate, Report**.
 
-The point isn't to turn every developer into a DBA. It's to stop treating the database like a black box. When you understand how your database behaves, you write better code, you debug faster, and you know when you're holding a lock across an API call.
+The point isn't to turn every developer into a DBA. It's to stop treating the database like a black box. When you understand how your database behaves, you write better code and debug faster. You also know when you're holding a lock across an API call.
 
 ### Prepare
 
@@ -67,7 +68,7 @@ It's fair to say this feels like paperwork, but the alternative is worse: a wild
 If you're about to contact your database team, ask yourself:
 
 - Do I have the exact SQL and parameters that ran?
-- If there was an error, do I have the full error, and have I tried looking up the SQLCODE/SQLSTATE?
+- If there was an error, do I have the full error? Have I tried looking up the SQLCODE/SQLSTATE?
 - Do I know the transaction boundary ... where it begins and where it commits?
 - Do I have an `EXPLAIN` plan (or at least row counts and indexes involved)?
 - Do I have a timestamp and environment?
@@ -85,3 +86,7 @@ The framework here covers the self-service side. But when things get harder ... 
 - [Feedly Top Database Blogs](https://feedly.com/i/top/database-blogs) - curated list of database engineering blogs
 - [Use The Index, Luke!](https://use-the-index-luke.com/) - practical indexing and query performance guidance
 - [PostgreSQL EXPLAIN](https://www.postgresql.org/docs/current/using-explain.html) - how to inspect query plans
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1610" height="460" viewBox="0 0 1610 460" role="img" aria-labelledby="title desc">
+  <title id="title">Who does what in the domain DBA model</title>
+  <desc id="desc">Matrix of five relational-database roles across eleven work areas. Filled circles show hands-on work, open circles show advice or review, and blank cells are not a focus. Architect: hands-on domain design; advice on logical/physical design. Product team: hands-on domain design, database logic and query tuning; advice on logical/physical design, object changes, grants and access and backup and recovery. Domain DBA: hands-on logical/physical design, object changes, database logic, query tuning, grants and access, maintenance and backup and recovery; advice on domain design and governance, standards and the DBA guild. Enterprise DBA team: hands-on logical/physical design, object changes, database logic, query tuning, grants and access, maintenance, backup and recovery and governance, standards and the DBA guild. Platform team (DBSA, DBRE, system programmer): hands-on grants and access, maintenance, backup and recovery, installation and platform support; advice on query tuning and governance, standards and the DBA guild.</desc>
+  <defs>
+    <circle id="work" r="6.5" fill="#21574c"/>
+    <circle id="advise" r="6" fill="white" stroke="#52655e" stroke-width="1.8"/>
+  </defs>
+  <rect width="1610" height="460" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#202827">
+    <text x="20" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="32">Who does what in the domain DBA model</text>
+    <use xlink:href="#work" x="27" y="61"/><text x="44" y="68">Hands-on work</text>
+    <use xlink:href="#advise" x="231" y="61"/><text x="248" y="68">Advice or review</text>
+    <text x="471" y="68">Blank: not a focus here</text>
+
+    <g id="work-areas" font-size="19" font-weight="bold" text-anchor="middle">
+      <g>
+        <text x="340" y="147">Domain</text><text x="340" y="170">Design</text>
+      </g>
+      <g>
+        <text x="453" y="124">Logical and</text><text x="453" y="147">Physical</text><text x="453" y="170">Design</text>
+      </g>
+      <g>
+        <text x="589" y="101">Changes to</text><text x="589" y="124">Tables /</text><text x="589" y="147">Indexes /</text><text x="589" y="170">Keys</text>
+      </g>
+      <g>
+        <text x="708" y="147">Database</text><text x="708" y="170">Logic</text>
+      </g>
+      <g>
+        <text x="810" y="147">Tune</text><text x="810" y="170">Queries</text>
+      </g>
+      <g>
+        <text x="912" y="147">Grants /</text><text x="912" y="170">Access</text>
+      </g>
+      <g>
+        <text x="1036" y="147">Database</text><text x="1036" y="170">Maintenance</text>
+      </g>
+      <g>
+        <text x="1161" y="147">Backup /</text><text x="1161" y="170">Recovery</text>
+      </g>
+      <g>
+        <text x="1291" y="124">Governance /</text><text x="1291" y="147">Standards /</text><text x="1291" y="170">Guild</text>
+      </g>
+      <g>
+        <text x="1427" y="124">Install /</text><text x="1427" y="147">Upgrade</text><text x="1427" y="170">Database</text>
+      </g>
+      <g>
+        <text x="1540" y="147">Support</text><text x="1540" y="170">Platform</text>
+      </g>
+    </g>
+    <text x="20" y="170" font-weight="bold">Role</text>
+    <path d="M20 184 H1590 M20 420 H1590" fill="none" stroke="#97a59f"/>
+
+    <g id="role-profiles">
+      <g transform="translate(0 206)">
+        <text x="20" y="7">Architect</text>
+        <use xlink:href="#work" x="340"/><use xlink:href="#advise" x="453"/>
+      </g>
+      <g transform="translate(0 250)">
+        <text x="20" y="7">Product team</text>
+        <use xlink:href="#work" x="340"/><use xlink:href="#advise" x="453"/><use xlink:href="#advise" x="589"/><use xlink:href="#work" x="708"/><use xlink:href="#work" x="810"/><use xlink:href="#advise" x="912"/><use xlink:href="#advise" x="1161"/>
+      </g>
+      <g transform="translate(0 294)">
+        <text x="20" y="7">Domain DBA</text>
+        <use xlink:href="#advise" x="340"/><use xlink:href="#work" x="453"/><use xlink:href="#work" x="589"/><use xlink:href="#work" x="708"/><use xlink:href="#work" x="810"/><use xlink:href="#work" x="912"/><use xlink:href="#work" x="1036"/><use xlink:href="#work" x="1161"/><use xlink:href="#advise" x="1291"/>
+      </g>
+      <g transform="translate(0 338)">
+        <text x="20" y="7">Enterprise DBA team</text>
+        <use xlink:href="#work" x="453"/><use xlink:href="#work" x="589"/><use xlink:href="#work" x="708"/><use xlink:href="#work" x="810"/><use xlink:href="#work" x="912"/><use xlink:href="#work" x="1036"/><use xlink:href="#work" x="1161"/><use xlink:href="#work" x="1291"/>
+      </g>
+      <g transform="translate(0 390)">
+        <text x="20" y="-5">Platform team</text><text x="20" y="19">(DBSA, DBRE, system programmer)</text>
+        <use xlink:href="#advise" x="810"/><use xlink:href="#work" x="912"/><use xlink:href="#work" x="1036"/><use xlink:href="#work" x="1161"/><use xlink:href="#advise" x="1291"/><use xlink:href="#work" x="1427"/><use xlink:href="#work" x="1540"/>
+      </g>
+    </g>
+  </g>
+</svg>

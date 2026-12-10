@@ -1,0 +1,472 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="1031" viewBox="0 0 670 1031" role="img" aria-labelledby="title desc">
+<title id="title">Share of ads mentioning each work theme</title>
+<desc id="desc">Two independent samples. Columns compare Database Administrator, Database Engineer, Data Engineer and Database Reliability Engineer. Each line's length shows the labeled share on a common zero to 100 percent scale. Titles with fewer than 30 ads also show the count. A dash marks a title with no ads in that sample.</desc>
+<metadata>LinkedIn counts adapted from Arsh Koneru and contributors, LinkedIn Job Postings (2023–2024), Kaggle v13, CC BY-SA 4.0. Other source: Himalayas job search API.</metadata>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#202827">
+<text x="10" y="25" font-size="23" font-weight="bold">Share of ads mentioning each theme</text>
+<text x="10" y="55" font-size="19" font-weight="bold">LinkedIn via Kaggle v13</text>
+<text x="10" y="75" font-size="14">Listed 2024-04-05 to 2024-04-19 (UTC)</text>
+<text x="225" y="115" font-size="15" font-weight="bold">Database</text>
+<text x="225" y="132" font-size="15" font-weight="bold">Administrator</text>
+<text x="225" y="150" font-size="14">154 ads</text>
+<text x="333" y="115" font-size="15" font-weight="bold">Database</text>
+<text x="333" y="132" font-size="15" font-weight="bold">Engineer</text>
+<text x="333" y="150" font-size="14">16 ads</text>
+<text x="441" y="115" font-size="15" font-weight="bold">Data</text>
+<text x="441" y="132" font-size="15" font-weight="bold">Engineer</text>
+<text x="441" y="150" font-size="14">277 ads</text>
+<text x="549" y="98" font-size="15" font-weight="bold">Database</text>
+<text x="549" y="115" font-size="15" font-weight="bold">Reliability</text>
+<text x="549" y="132" font-size="15" font-weight="bold">Engineer</text>
+<text x="549" y="150" font-size="14" fill="#5f6b68">No ads in sample</text>
+<text x="10" y="178" font-size="15">Backup and recovery</text>
+<g><title>Backup and recovery · Database Administrator: 93/154 (60%)</title>
+<text x="225" y="178" font-size="16">60%</text>
+<path d="M225 183h50.727" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Backup and recovery · Database Engineer: 6/16 (38%)</title>
+<text x="333" y="178" font-size="16">38%</text>
+<text x="381" y="178" font-size="12" fill="#5f6b68">6/16</text>
+<path d="M333 183h31.500" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Backup and recovery · Data Engineer: 5/277 (2%)</title>
+<text x="441" y="178" font-size="16">2%</text>
+<path d="M441 183h1.516" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Backup and recovery · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="178" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="207" font-size="15">High availability / DR</text>
+<g><title>High availability and DR · Database Administrator: 64/154 (42%)</title>
+<text x="225" y="207" font-size="16">42%</text>
+<path d="M225 212h34.909" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>High availability and DR · Database Engineer: 4/16 (25%)</title>
+<text x="333" y="207" font-size="16">25%</text>
+<text x="381" y="207" font-size="12" fill="#5f6b68">4/16</text>
+<path d="M333 212h21.000" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>High availability and DR · Data Engineer: 9/277 (3%)</title>
+<text x="441" y="207" font-size="16">3%</text>
+<path d="M441 212h2.729" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>High availability and DR · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="207" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="236" font-size="15">Patching and upgrades</text>
+<g><title>Patching and upgrades · Database Administrator: 79/154 (51%)</title>
+<text x="225" y="236" font-size="16">51%</text>
+<path d="M225 241h43.091" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Patching and upgrades · Database Engineer: 6/16 (38%)</title>
+<text x="333" y="236" font-size="16">38%</text>
+<text x="381" y="236" font-size="12" fill="#5f6b68">6/16</text>
+<path d="M333 241h31.500" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Patching and upgrades · Data Engineer: 4/277 (1%)</title>
+<text x="441" y="236" font-size="16">1%</text>
+<path d="M441 241h1.213" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Patching and upgrades · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="236" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="265" font-size="15">Security and access</text>
+<g><title>Database security and access · Database Administrator: 93/154 (60%)</title>
+<text x="225" y="265" font-size="16">60%</text>
+<path d="M225 270h50.727" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Database security and access · Database Engineer: 10/16 (62%)</title>
+<text x="333" y="265" font-size="16">62%</text>
+<text x="381" y="265" font-size="12" fill="#5f6b68">10/16</text>
+<path d="M333 270h52.500" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Database security and access · Data Engineer: 93/277 (34%)</title>
+<text x="441" y="265" font-size="16">34%</text>
+<path d="M441 270h28.202" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Database security and access · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="265" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="294" font-size="15">Performance tuning</text>
+<g><title>Performance tuning · Database Administrator: 95/154 (62%)</title>
+<text x="225" y="294" font-size="16">62%</text>
+<path d="M225 299h51.818" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Performance tuning · Database Engineer: 8/16 (50%)</title>
+<text x="333" y="294" font-size="16">50%</text>
+<text x="381" y="294" font-size="12" fill="#5f6b68">8/16</text>
+<path d="M333 299h42.000" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Performance tuning · Data Engineer: 29/277 (10%)</title>
+<text x="441" y="294" font-size="16">10%</text>
+<path d="M441 299h8.794" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Performance tuning · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="294" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="323" font-size="15">Monitoring</text>
+<g><title>Monitoring · Database Administrator: 95/154 (62%)</title>
+<text x="225" y="323" font-size="16">62%</text>
+<path d="M225 328h51.818" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Monitoring · Database Engineer: 7/16 (44%)</title>
+<text x="333" y="323" font-size="16">44%</text>
+<text x="381" y="323" font-size="12" fill="#5f6b68">7/16</text>
+<path d="M333 328h36.750" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Monitoring · Data Engineer: 70/277 (25%)</title>
+<text x="441" y="323" font-size="16">25%</text>
+<path d="M441 328h21.227" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Monitoring · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="323" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="352" font-size="15">Modeling and schema</text>
+<g><title>Data modeling and schema · Database Administrator: 38/154 (25%)</title>
+<text x="225" y="352" font-size="16">25%</text>
+<path d="M225 357h20.727" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Data modeling and schema · Database Engineer: 5/16 (31%)</title>
+<text x="333" y="352" font-size="16">31%</text>
+<text x="381" y="352" font-size="12" fill="#5f6b68">5/16</text>
+<path d="M333 357h26.250" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Data modeling and schema · Data Engineer: 120/277 (43%)</title>
+<text x="441" y="352" font-size="16">43%</text>
+<path d="M441 357h36.390" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Data modeling and schema · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="352" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="381" font-size="15">Pipelines</text>
+<g><title>Pipelines · Database Administrator: 3/154 (2%)</title>
+<text x="225" y="381" font-size="16">2%</text>
+<path d="M225 386h1.636" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Pipelines · Database Engineer: 4/16 (25%)</title>
+<text x="333" y="381" font-size="16">25%</text>
+<text x="381" y="381" font-size="12" fill="#5f6b68">4/16</text>
+<path d="M333 386h21.000" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Pipelines · Data Engineer: 179/277 (65%)</title>
+<text x="441" y="381" font-size="16">65%</text>
+<path d="M441 386h54.282" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Pipelines · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="381" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="410" font-size="15">ETL / ELT</text>
+<g><title>ETL / ELT · Database Administrator: 12/154 (8%)</title>
+<text x="225" y="410" font-size="16">8%</text>
+<path d="M225 415h6.545" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>ETL / ELT · Database Engineer: 5/16 (31%)</title>
+<text x="333" y="410" font-size="16">31%</text>
+<text x="381" y="410" font-size="12" fill="#5f6b68">5/16</text>
+<path d="M333 415h26.250" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>ETL / ELT · Data Engineer: 128/277 (46%)</title>
+<text x="441" y="410" font-size="16">46%</text>
+<path d="M441 415h38.816" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>ETL / ELT · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="410" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="439" font-size="15">Spark / Databricks / Snowflake</text>
+<g><title>Spark, Databricks, Snowflake · Database Administrator: 6/154 (4%)</title>
+<text x="225" y="439" font-size="16">4%</text>
+<path d="M225 444h3.273" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Spark, Databricks, Snowflake · Database Engineer: 1/16 (6%)</title>
+<text x="333" y="439" font-size="16">6%</text>
+<text x="381" y="439" font-size="12" fill="#5f6b68">1/16</text>
+<path d="M333 444h5.250" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Spark, Databricks, Snowflake · Data Engineer: 178/277 (64%)</title>
+<text x="441" y="439" font-size="16">64%</text>
+<path d="M441 444h53.978" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Spark, Databricks, Snowflake · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="439" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="468" font-size="15">Analytics and reporting</text>
+<g><title>Analytics and reporting · Database Administrator: 65/154 (42%)</title>
+<text x="225" y="468" font-size="16">42%</text>
+<path d="M225 473h35.455" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Analytics and reporting · Database Engineer: 8/16 (50%)</title>
+<text x="333" y="468" font-size="16">50%</text>
+<text x="381" y="468" font-size="12" fill="#5f6b68">8/16</text>
+<path d="M333 473h42.000" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Analytics and reporting · Data Engineer: 201/277 (73%)</title>
+<text x="441" y="468" font-size="16">73%</text>
+<path d="M441 473h60.953" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Analytics and reporting · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="468" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="497" font-size="15">Python</text>
+<g><title>Python · Database Administrator: 22/154 (14%)</title>
+<text x="225" y="497" font-size="16">14%</text>
+<path d="M225 502h12.000" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Python · Database Engineer: 4/16 (25%)</title>
+<text x="333" y="497" font-size="16">25%</text>
+<text x="381" y="497" font-size="12" fill="#5f6b68">4/16</text>
+<path d="M333 502h21.000" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Python · Data Engineer: 198/277 (71%)</title>
+<text x="441" y="497" font-size="16">71%</text>
+<path d="M441 502h60.043" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Python · Database Reliability Engineer: no ads in sample</title>
+<text x="549" y="497" font-size="16" fill="#5f6b68">—</text>
+</g>
+<text x="10" y="531" font-size="19" font-weight="bold">Himalayas remote jobs</text>
+<text x="10" y="551" font-size="14">Fetched 2026-12-02 (UTC)</text>
+<text x="225" y="591" font-size="15" font-weight="bold">Database</text>
+<text x="225" y="608" font-size="15" font-weight="bold">Administrator</text>
+<text x="225" y="626" font-size="14">103 ads</text>
+<text x="333" y="591" font-size="15" font-weight="bold">Database</text>
+<text x="333" y="608" font-size="15" font-weight="bold">Engineer</text>
+<text x="333" y="626" font-size="14">26 ads</text>
+<text x="441" y="591" font-size="15" font-weight="bold">Data</text>
+<text x="441" y="608" font-size="15" font-weight="bold">Engineer</text>
+<text x="441" y="626" font-size="14">287 ads</text>
+<text x="549" y="574" font-size="15" font-weight="bold">Database</text>
+<text x="549" y="591" font-size="15" font-weight="bold">Reliability</text>
+<text x="549" y="608" font-size="15" font-weight="bold">Engineer</text>
+<text x="549" y="626" font-size="14">10 ads</text>
+<text x="10" y="654" font-size="15">Backup and recovery</text>
+<g><title>Backup and recovery · Database Administrator: 88/103 (85%)</title>
+<text x="225" y="654" font-size="16">85%</text>
+<path d="M225 659h71.767" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Backup and recovery · Database Engineer: 17/26 (65%)</title>
+<text x="333" y="654" font-size="16">65%</text>
+<text x="381" y="654" font-size="12" fill="#5f6b68">17/26</text>
+<path d="M333 659h54.923" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Backup and recovery · Data Engineer: 21/287 (7%)</title>
+<text x="441" y="654" font-size="16">7%</text>
+<path d="M441 659h6.146" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Backup and recovery · Database Reliability Engineer: 10/10 (100%)</title>
+<text x="549" y="654" font-size="16">100%</text>
+<text x="597" y="654" font-size="12" fill="#5f6b68">10/10</text>
+<path d="M549 659h84.000" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="683" font-size="15">High availability / DR</text>
+<g><title>High availability and DR · Database Administrator: 65/103 (63%)</title>
+<text x="225" y="683" font-size="16">63%</text>
+<path d="M225 688h53.010" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>High availability and DR · Database Engineer: 14/26 (54%)</title>
+<text x="333" y="683" font-size="16">54%</text>
+<text x="381" y="683" font-size="12" fill="#5f6b68">14/26</text>
+<path d="M333 688h45.231" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>High availability and DR · Data Engineer: 12/287 (4%)</title>
+<text x="441" y="683" font-size="16">4%</text>
+<path d="M441 688h3.512" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>High availability and DR · Database Reliability Engineer: 9/10 (90%)</title>
+<text x="549" y="683" font-size="16">90%</text>
+<text x="597" y="683" font-size="12" fill="#5f6b68">9/10</text>
+<path d="M549 688h75.600" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="712" font-size="15">Patching and upgrades</text>
+<g><title>Patching and upgrades · Database Administrator: 69/103 (67%)</title>
+<text x="225" y="712" font-size="16">67%</text>
+<path d="M225 717h56.272" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Patching and upgrades · Database Engineer: 7/26 (27%)</title>
+<text x="333" y="712" font-size="16">27%</text>
+<text x="381" y="712" font-size="12" fill="#5f6b68">7/26</text>
+<path d="M333 717h22.615" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Patching and upgrades · Data Engineer: 9/287 (3%)</title>
+<text x="441" y="712" font-size="16">3%</text>
+<path d="M441 717h2.634" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Patching and upgrades · Database Reliability Engineer: 5/10 (50%)</title>
+<text x="549" y="712" font-size="16">50%</text>
+<text x="597" y="712" font-size="12" fill="#5f6b68">5/10</text>
+<path d="M549 717h42.000" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="741" font-size="15">Security and access</text>
+<g><title>Database security and access · Database Administrator: 87/103 (84%)</title>
+<text x="225" y="741" font-size="16">84%</text>
+<path d="M225 746h70.951" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Database security and access · Database Engineer: 22/26 (85%)</title>
+<text x="333" y="741" font-size="16">85%</text>
+<text x="381" y="741" font-size="12" fill="#5f6b68">22/26</text>
+<path d="M333 746h71.077" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Database security and access · Data Engineer: 145/287 (51%)</title>
+<text x="441" y="741" font-size="16">51%</text>
+<path d="M441 746h42.439" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Database security and access · Database Reliability Engineer: 8/10 (80%)</title>
+<text x="549" y="741" font-size="16">80%</text>
+<text x="597" y="741" font-size="12" fill="#5f6b68">8/10</text>
+<path d="M549 746h67.200" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="770" font-size="15">Performance tuning</text>
+<g><title>Performance tuning · Database Administrator: 81/103 (79%)</title>
+<text x="225" y="770" font-size="16">79%</text>
+<path d="M225 775h66.058" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Performance tuning · Database Engineer: 19/26 (73%)</title>
+<text x="333" y="770" font-size="16">73%</text>
+<text x="381" y="770" font-size="12" fill="#5f6b68">19/26</text>
+<path d="M333 775h61.385" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Performance tuning · Data Engineer: 70/287 (24%)</title>
+<text x="441" y="770" font-size="16">24%</text>
+<path d="M441 775h20.488" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Performance tuning · Database Reliability Engineer: 8/10 (80%)</title>
+<text x="549" y="770" font-size="16">80%</text>
+<text x="597" y="770" font-size="12" fill="#5f6b68">8/10</text>
+<path d="M549 775h67.200" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="799" font-size="15">Monitoring</text>
+<g><title>Monitoring · Database Administrator: 88/103 (85%)</title>
+<text x="225" y="799" font-size="16">85%</text>
+<path d="M225 804h71.767" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Monitoring · Database Engineer: 16/26 (62%)</title>
+<text x="333" y="799" font-size="16">62%</text>
+<text x="381" y="799" font-size="12" fill="#5f6b68">16/26</text>
+<path d="M333 804h51.692" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Monitoring · Data Engineer: 146/287 (51%)</title>
+<text x="441" y="799" font-size="16">51%</text>
+<path d="M441 804h42.732" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Monitoring · Database Reliability Engineer: 10/10 (100%)</title>
+<text x="549" y="799" font-size="16">100%</text>
+<text x="597" y="799" font-size="12" fill="#5f6b68">10/10</text>
+<path d="M549 804h84.000" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="828" font-size="15">Modeling and schema</text>
+<g><title>Data modeling and schema · Database Administrator: 43/103 (42%)</title>
+<text x="225" y="828" font-size="16">42%</text>
+<path d="M225 833h35.068" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Data modeling and schema · Database Engineer: 19/26 (73%)</title>
+<text x="333" y="828" font-size="16">73%</text>
+<text x="381" y="828" font-size="12" fill="#5f6b68">19/26</text>
+<path d="M333 833h61.385" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Data modeling and schema · Data Engineer: 199/287 (69%)</title>
+<text x="441" y="828" font-size="16">69%</text>
+<path d="M441 833h58.244" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Data modeling and schema · Database Reliability Engineer: 6/10 (60%)</title>
+<text x="549" y="828" font-size="16">60%</text>
+<text x="597" y="828" font-size="12" fill="#5f6b68">6/10</text>
+<path d="M549 833h50.400" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="857" font-size="15">Pipelines</text>
+<g><title>Pipelines · Database Administrator: 18/103 (17%)</title>
+<text x="225" y="857" font-size="16">17%</text>
+<path d="M225 862h14.680" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Pipelines · Database Engineer: 15/26 (58%)</title>
+<text x="333" y="857" font-size="16">58%</text>
+<text x="381" y="857" font-size="12" fill="#5f6b68">15/26</text>
+<path d="M333 862h48.462" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Pipelines · Data Engineer: 255/287 (89%)</title>
+<text x="441" y="857" font-size="16">89%</text>
+<path d="M441 862h74.634" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Pipelines · Database Reliability Engineer: 2/10 (20%)</title>
+<text x="549" y="857" font-size="16">20%</text>
+<text x="597" y="857" font-size="12" fill="#5f6b68">2/10</text>
+<path d="M549 862h16.800" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="886" font-size="15">ETL / ELT</text>
+<g><title>ETL / ELT · Database Administrator: 12/103 (12%)</title>
+<text x="225" y="886" font-size="16">12%</text>
+<path d="M225 891h9.786" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>ETL / ELT · Database Engineer: 8/26 (31%)</title>
+<text x="333" y="886" font-size="16">31%</text>
+<text x="381" y="886" font-size="12" fill="#5f6b68">8/26</text>
+<path d="M333 891h25.846" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>ETL / ELT · Data Engineer: 163/287 (57%)</title>
+<text x="441" y="886" font-size="16">57%</text>
+<path d="M441 891h47.707" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>ETL / ELT · Database Reliability Engineer: 1/10 (10%)</title>
+<text x="549" y="886" font-size="16">10%</text>
+<text x="597" y="886" font-size="12" fill="#5f6b68">1/10</text>
+<path d="M549 891h8.400" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="915" font-size="15">Spark / Databricks / Snowflake</text>
+<g><title>Spark, Databricks, Snowflake · Database Administrator: 6/103 (6%)</title>
+<text x="225" y="915" font-size="16">6%</text>
+<path d="M225 920h4.893" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Spark, Databricks, Snowflake · Database Engineer: 7/26 (27%)</title>
+<text x="333" y="915" font-size="16">27%</text>
+<text x="381" y="915" font-size="12" fill="#5f6b68">7/26</text>
+<path d="M333 920h22.615" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Spark, Databricks, Snowflake · Data Engineer: 188/287 (66%)</title>
+<text x="441" y="915" font-size="16">66%</text>
+<path d="M441 920h55.024" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Spark, Databricks, Snowflake · Database Reliability Engineer: 0/10 (0%)</title>
+<text x="549" y="915" font-size="16">0%</text>
+<text x="597" y="915" font-size="12" fill="#5f6b68">0/10</text>
+<path d="M549 920h0.000" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="944" font-size="15">Analytics and reporting</text>
+<g><title>Analytics and reporting · Database Administrator: 45/103 (44%)</title>
+<text x="225" y="944" font-size="16">44%</text>
+<path d="M225 949h36.699" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Analytics and reporting · Database Engineer: 12/26 (46%)</title>
+<text x="333" y="944" font-size="16">46%</text>
+<text x="381" y="944" font-size="12" fill="#5f6b68">12/26</text>
+<path d="M333 949h38.769" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Analytics and reporting · Data Engineer: 243/287 (85%)</title>
+<text x="441" y="944" font-size="16">85%</text>
+<path d="M441 949h71.122" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Analytics and reporting · Database Reliability Engineer: 6/10 (60%)</title>
+<text x="549" y="944" font-size="16">60%</text>
+<text x="597" y="944" font-size="12" fill="#5f6b68">6/10</text>
+<path d="M549 949h50.400" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="973" font-size="15">Python</text>
+<g><title>Python · Database Administrator: 37/103 (36%)</title>
+<text x="225" y="973" font-size="16">36%</text>
+<path d="M225 978h30.175" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Python · Database Engineer: 10/26 (38%)</title>
+<text x="333" y="973" font-size="16">38%</text>
+<text x="381" y="973" font-size="12" fill="#5f6b68">10/26</text>
+<path d="M333 978h32.308" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Python · Data Engineer: 208/287 (72%)</title>
+<text x="441" y="973" font-size="16">72%</text>
+<path d="M441 978h60.878" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<g><title>Python · Database Reliability Engineer: 7/10 (70%)</title>
+<text x="549" y="973" font-size="16">70%</text>
+<text x="597" y="973" font-size="12" fill="#5f6b68">7/10</text>
+<path d="M549 978h58.800" stroke="#37665b" stroke-width="2.5"/>
+</g>
+<text x="10" y="1002" font-size="14">Each ad counts once per theme. Compare titles within each sample.</text>
+<text x="10" y="1020" font-size="14">Line length: share. Under 30 ads, the count is shown too.</text>
+</g></svg>

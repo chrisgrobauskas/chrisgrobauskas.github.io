@@ -20,7 +20,7 @@ With modernization efforts, new systems often get the spotlight and celebrating 
 
 <!-- more -->
 
-Legacy engineers keep the present running while the future is still being built. They bring deep institutional knowledge, production support experience, and insight into why systems were built the way they were, knowledge earned through past rewrites, migrations, and upgrades.
+Legacy engineers keep the present running while the future is still being built. They bring deep institutional knowledge, production support experience, and insight into why systems were built the way they were. That knowledge was earned through past rewrites, migrations, and upgrades.
 
 Many are mid-career, not just folks nearing retirement. They've got years of impact ahead and can play a vital role in both today's operations and tomorrow's transformation.
 
@@ -63,3 +63,7 @@ Already stretched too thin to get involved? That's a real barrier, but it's also
 - [Bus factor - Wikipedia](https://en.wikipedia.org/wiki/Bus_factor) - concentrated knowledge is operational risk
 - [Bridging the Knowledge Chasm](/blog/2025/bridging-knowledge-chasm/) - a structured transition for retirement and attrition
 - [The Neglect Trap](/blog/2026/neglected-systems/) - what happens when disinvestment signals become neglect
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

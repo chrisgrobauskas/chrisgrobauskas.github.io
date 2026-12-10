@@ -1,4 +1,21 @@
 {{- $url := .Destination -}}
 {{- $isExternal := or (strings.HasPrefix $url "http://") (strings.HasPrefix $url "https://") -}}
+{{- $live := true -}}
+{{- if strings.HasPrefix $url "/blog/" -}}
+  {{- /* Look up by file path (finds unlisted pages, e.g. build.list: never),
+         then by published URL (finds pages with a slug override). */ -}}
+  {{- $bare := index (split $url "#") 0 | strings.TrimSuffix "/" -}}
+  {{- if not (or (site.GetPage $bare) (where site.Pages "RelPermalink" (printf "%s/" $bare))) -}}
+    {{- $live = false -}}
+    {{- warnf "%s links to unpublished or missing page %s" .Page.File.Path $url -}}
+  {{- end -}}
+{{- end -}}
+{{- if $live -}}
 <a href="{{ $url | safeURL }}"{{- if $isExternal }} target="_blank" rel="noopener noreferrer"{{ end -}}{{- with .Title }} title="{{ . }}"{{ end -}}>{{ .Text | safeHTML }}</a>
+{{- else -}}
+<span class="link-pending">{{ .Text | safeHTML }}<span class="link-pending-note"> (coming soon)</span></span>
+{{- end -}}
 {{- /* External links open in a new tab with noopener noreferrer for security. */ -}}
+{{- /* Links to /blog/ pages that are not in this build (draft or future-dated) render as plain text,
+       so a staggered series has no dead links. Each one logs a warning; in a `hugo -D -F` build,
+       any such warning is a typo. */ -}}

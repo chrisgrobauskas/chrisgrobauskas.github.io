@@ -27,7 +27,7 @@ The standard playbook says: backfill early, document everything, hand off, move 
 
 That works when knowledge is procedural and already written down. It breaks down when decades of context live only in someone's head ... the workaround that prevented the 2 AM outage, the vendor quirk nobody filed a ticket for, the reason a certain configuration exists at all.
 
-Every team is busy, and documentation is usually already behind. Under those conditions, a structured transition can sound like "nice to have" work.
+Every team is busy. Documentation is usually already behind. Under those conditions, a structured transition can sound like "nice to have" work.
 
 When the knowledge is critical, though, it is risk management.
 
@@ -93,3 +93,7 @@ If you want a quick gut check, run the [3C Vacation Test](/blog/2023/3c-vacation
 - [Legacy Teams](/blog/2025/legacy-teams/) - why modernization efforts need the people who run today's system
 - [The 3C Vacation Test](/blog/2023/3c-vacation-test/) - capability, confidence, and capacity before you're out
 - [The Neglect Trap](/blog/2026/neglected-systems/) - the organizational dynamic that accelerates knowledge loss during migrations
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

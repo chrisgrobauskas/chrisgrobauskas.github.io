@@ -40,7 +40,7 @@ But GenAI-generated code isn't magical. Anyone who has used these tools has enco
 
 The real challenge is volume: if we choose, agents can generate code far faster than humans can responsibly review it. Human review doesn't catch every bug, but completely removing it just to unblock the agent's velocity is a dangerous tradeoff. When you collapse the lifecycle and let AI deploy to production without review, you are accepting a higher rate of flawed logic hitting your system.
 
-And most production systems exist to maintain state. Someone, not something, has to be accountable for what ships to those systems. I wrote about why in [Human in the Loop](/blog/2023/human-in-the-loop/). In regulated industries, a human reviewing and approving deployments isn't just prudent ... it's a compliance expectation. [HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) governs healthcare data, [PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) covers payment systems, and [Sarbanes-Oxley](https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act#Section_404:_Assessment_of_internal_control) mandates internal controls over financial reporting, including IT change management.
+And most production systems exist to maintain state. Someone, not something, has to be accountable for what ships to those systems. I wrote about why in [Human in the Loop](/blog/2023/human-in-the-loop/). In regulated industries, a human reviewing and approving deployments isn't just prudent ... it's a compliance expectation. [HIPAA](https://www.hhs.gov/hipaa/for-professionals/security/index.html) governs healthcare data. [PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) covers payment systems. [Sarbanes-Oxley](https://en.wikipedia.org/wiki/Sarbanes%E2%80%93Oxley_Act#Section_404:_Assessment_of_internal_control) mandates internal controls over financial reporting, including IT change management.
 
 ## Code Rollbacks Don't Fix State
 
@@ -60,7 +60,7 @@ The article asks us to imagine agents that "detect the regression and fix it." B
 
 Corrupted data doesn't stay in one place. It propagates across systems, gets saved, transmitted, and consumed downstream. You can't fix it with a system rollback or database restore because that also undoes the good updates that happened in the same window. The failure modes get more complex when transactions span services ... I wrote about that in [Distributed Transactions](/blog/2025/transactions/).
 
-Backups are essential, but they're a blunt instrument for corruption caused by a bad deployment. A restore rolls the entire database back. Every valid write after that point ... new customer orders, payment confirmations, status updates ... is lost along with the corrupted data. Good and bad updates happen during the same window, and a restore cannot selectively revert only the bad data.
+Backups are essential, but they're a blunt instrument for corruption caused by a bad deployment. A restore rolls the entire database back. Every valid write after that point ... new customer orders, payment confirmations, status updates ... is lost along with the corrupted data. Good and bad updates happen during the same window. A restore cannot selectively revert only the bad data.
 
 The only way around this is surgical: identify exactly which rows were affected and correct only those. Today, that requires human triage.
 
@@ -70,7 +70,7 @@ Blue/green deployments, dark launches (running new code against production traff
 
 Change Data Capture (CDC) streams a record for every database change. That sounds like it should solve the problem. In practice, CDC gives you logs, not answers. A production database might see thousands of writes per second. Identifying which writes were caused by a bug versus normal operations requires understanding the business logic, the failure mode, and the downstream effects. No current system does this automatically.
 
-Patterns like append-only ledgers, saga-based compensation, and event-sourced architectures can narrow the exposure further. But they narrow it; they don't close it. Each requires careful design upfront, and none automatically determine which writes were corrupted versus correct. These tools are valuable for compliance and forensics. They are not automatic recovery mechanisms.
+Patterns like append-only ledgers, saga-based compensation, and event-sourced architectures can narrow the exposure further. But they narrow it; they don't close it. Each requires careful design upfront. None automatically determine which writes were corrupted versus correct. These tools are valuable for compliance and forensics. They are not automatic recovery mechanisms.
 
 ## Before You Collapse the Lifecycle
 
@@ -86,7 +86,7 @@ Before adopting an agent-driven deploy loop for production systems that store st
 
 The obvious next move is to reach for GenAI: let an agent analyze the change stream, identify the bad writes, and propose corrections. I hope to see cases where automated reasoning can assist data engineers and DBAs during a recovery.
 
-But GenAI tools shouldn't be the sole decision-makers here. The data needed to determine what to fix is situational, shaped by business rules, system history, and context that isn't in the change stream. GenAI's confidence can exceed its accuracy, and when it gets a recovery wrong, no one is automatically accountable for what breaks next.
+But GenAI tools shouldn't be the sole decision-makers here. The data needed to determine what to fix is situational, shaped by business rules, system history, and context that isn't in the change stream. GenAI's confidence can exceed its accuracy. When it gets a recovery wrong, no one is automatically accountable for what breaks next.
 
 The collaborative loop that works well in coding ... try something, observe the result, iterate ... is dangerous when applied to production databases. A wrong attempt doesn't just fail to fix the problem. It compounds the original damage, layering new inconsistencies that make eventual human intervention significantly harder.
 
@@ -114,3 +114,7 @@ You can automate code generation. You can accelerate delivery. You can compress 
 - [HIPAA Security Rule - HHS](https://www.hhs.gov/hipaa/for-professionals/security/index.html) - safeguard requirements for electronic protected health information
 - [PCI DSS - PCI Security Standards Council](https://www.pcisecuritystandards.org/standards/pci-dss/) - data security standards for organizations handling payment card data
 - [Systems Development Life Cycle - Wikipedia](https://en.wikipedia.org/wiki/Systems_development_life_cycle) - the classical SDLC, where the final phase is maintenance
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

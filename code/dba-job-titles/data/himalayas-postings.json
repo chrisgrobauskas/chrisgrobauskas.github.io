@@ -1,0 +1,105 @@
+{
+  "source": "Himalayas remote jobs",
+  "fetched_utc": "2026-12-02",
+  "query_page_caps": {
+    "database administrator": 25,
+    "DBA": 25,
+    "database engineer": 30,
+    "data engineer": 30,
+    "database reliability engineer": 15,
+    "DBRE": 5
+  },
+  "pages_read": {
+    "database administrator": 23,
+    "DBA": 8,
+    "database engineer": 30,
+    "data engineer": 30,
+    "database reliability engineer": 11,
+    "DBRE": 1
+  },
+  "rows_scanned": 2004,
+  "themes": {
+    "Backup and recovery": "backup|back-up|restore|recovery",
+    "High availability and DR": "high availability|disaster recovery|failover|\\bha\\b|\\bdr\\b",
+    "Patching and upgrades": "\\bpatch|upgrade",
+    "Database security and access": "security|access control|privilege|permission|\\bgrants?\\b",
+    "Performance tuning": "tuning|query optimi|execution plan|\\bindex",
+    "Monitoring": "monitor",
+    "Data modeling and schema": "data model|schema",
+    "Pipelines": "pipeline",
+    "ETL / ELT": "\\betl\\b|\\belt\\b",
+    "Spark, Databricks, Snowflake": "\\bspark\\b|databricks|snowflake",
+    "Analytics and reporting": "analytic|business intelligence|\\bbi\\b|reporting|dashboard",
+    "Python": "\\bpython\\b"
+  },
+  "groups": {
+    "Database Administrator": {
+      "n": 103,
+      "mentions": {
+        "Backup and recovery": 88,
+        "High availability and DR": 65,
+        "Patching and upgrades": 69,
+        "Database security and access": 87,
+        "Performance tuning": 81,
+        "Monitoring": 88,
+        "Data modeling and schema": 43,
+        "Pipelines": 18,
+        "ETL / ELT": 12,
+        "Spark, Databricks, Snowflake": 6,
+        "Analytics and reporting": 45,
+        "Python": 37
+      }
+    },
+    "Database Engineer": {
+      "n": 26,
+      "mentions": {
+        "Backup and recovery": 17,
+        "High availability and DR": 14,
+        "Patching and upgrades": 7,
+        "Database security and access": 22,
+        "Performance tuning": 19,
+        "Monitoring": 16,
+        "Data modeling and schema": 19,
+        "Pipelines": 15,
+        "ETL / ELT": 8,
+        "Spark, Databricks, Snowflake": 7,
+        "Analytics and reporting": 12,
+        "Python": 10
+      }
+    },
+    "Data Engineer": {
+      "n": 287,
+      "mentions": {
+        "Backup and recovery": 21,
+        "High availability and DR": 12,
+        "Patching and upgrades": 9,
+        "Database security and access": 145,
+        "Performance tuning": 70,
+        "Monitoring": 146,
+        "Data modeling and schema": 199,
+        "Pipelines": 255,
+        "ETL / ELT": 163,
+        "Spark, Databricks, Snowflake": 188,
+        "Analytics and reporting": 243,
+        "Python": 208
+      }
+    },
+    "Database Reliability Engineer": {
+      "n": 10,
+      "mentions": {
+        "Backup and recovery": 10,
+        "High availability and DR": 9,
+        "Patching and upgrades": 5,
+        "Database security and access": 8,
+        "Performance tuning": 8,
+        "Monitoring": 10,
+        "Data modeling and schema": 6,
+        "Pipelines": 2,
+        "ETL / ELT": 1,
+        "Spark, Databricks, Snowflake": 0,
+        "Analytics and reporting": 6,
+        "Python": 7
+      }
+    }
+  }
+}

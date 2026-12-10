@@ -9,7 +9,7 @@ tags:
   - Knowledge Transfer
 ---
 
-I once came back from a week off to find that a time-sensitive task had simply waited for me. Nobody dropped the ball ... the ball was never passed. The team didn't lack talent. They lacked the setup to succeed without me, and that was my fault.
+I once came back from a week off to find that a time-sensitive task had simply waited for me. Nobody dropped the ball ... the ball was never passed. The team didn't lack talent. They lacked the setup to succeed without me. That was my fault.
 
 <!-- more -->
 
@@ -33,7 +33,7 @@ Can they do it *and know they can*?
 
 Capability without confidence still leaves someone frozen when it counts ... even someone who is technically ready will hesitate the first time they're alone. Practice together. Let them complete the task end-to-end at least once before it counts.
 
-Sometimes the gap isn't skill ... it's literally self-doubt. If that's the case, say so: "I've seen you handle this. I trust you." People do not read minds, and a sentence of direct encouragement costs nothing.
+Sometimes the gap isn't skill ... it's literally self-doubt. If that's the case, say so: "I've seen you handle this. I trust you." People do not read minds. A sentence of direct encouragement costs nothing.
 
 ## Capacity
 
@@ -55,9 +55,9 @@ Three things to prepare before you leave:
 
 **Escalation path.** Your backup needs to know when it's okay to make a call on their own and when to pull someone else in. Define the threshold: severity, time, impact. "If it's been down 15 minutes and customers are affected, call the on-call person" is a decision someone can follow. "Use your judgment" is not.
 
-Make clear when to pull in management and get everyone on the availability bridge. Explain the escalation path to new team members, and make sure they know that getting the right people on a call early is always the right call.
+Make clear when to pull in management and get everyone on the availability bridge. Explain the escalation path to new team members. Make sure they know that getting the right people on a call early is always the right call.
 
-> Documentation transfers not just the task, but the judgment behind it. A good runbook answers the question your backup hasn't thought to ask yet, and who to call if they are overwhelmed.
+> Documentation transfers not just the task, but the judgment behind it. A good runbook answers the question your backup hasn't thought to ask yet. It also says who to call if they're overwhelmed.
 
 ## The 3C Test
 
@@ -79,7 +79,7 @@ If the answer to any of those is no, that's the work to do before you leave ... 
 
 - **Ask what you own while someone is out.** Make the handoff explicit.
 - **Practice before it counts.** Run the task once with the usual owner watching.
-- **Say what you don't understand.** Confusion is normal, and we learn by asking.
+- **Say what you don't understand.** Confusion is normal. We learn by asking.
 - **Raise capacity issues early.** If you're overloaded, tell your manager.
 - **Know where the runbooks are.** If you can't find them, ask before you need them.
 - **Know who to escalate to and when.** Don't wait until something is on fire to find out.
@@ -88,3 +88,7 @@ If the answer to any of those is no, that's the work to do before you leave ... 
 
 - [Bus factor - Wikipedia](https://en.wikipedia.org/wiki/Bus_factor) - the risk of knowledge concentrated in one person
 - [What is a Runbook?](https://www.pagerduty.com/resources/automation/learn/what-is-a-runbook/) - a quick guide
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

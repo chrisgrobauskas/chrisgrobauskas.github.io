@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1610" height="914" viewBox="0 0 1610 914" role="img" aria-labelledby="title desc">
+  <title id="title">SFIA 9 levels for the skills a DBA uses</title>
+  <desc id="desc">SFIA 9 level ranges for the skills a DBA uses, from Level 1 (Follow) to Level 7 (Set strategy, inspire, mobilize). Core data skills: Data modeling and design, Levels 2 to 5; Database design, Levels 2 to 5; Database administration, Levels 2 to 5; Data management, Levels 2 to 6, with Level 6 marked as a step beyond Level 5. Supporting skills: Identity and access management, Levels 1 to 6; Programming/software development, Levels 2 to 6; Change control, Levels 2 to 6; Deployment, Levels 2 to 6; Incident management, Levels 1 to 6; Problem management, Levels 2 to 5. Steps beyond Level 5: Solution architecture, Levels 4 to 6; Enterprise and business architecture, Levels 5 to 7. The design and administration skills stop at Level 5. Supporting skills reach Level 6 in their own fields, not as DBA growth paths.</desc>
+  <rect width="1610" height="914" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#202827">
+    <text x="20" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="32">SFIA 9 levels for the skills a DBA uses</text>
+    <rect x="20" y="56" width="16" height="16" rx="3" fill="#21574c"/><text x="44" y="70">Core data skills</text>
+    <rect x="244" y="56" width="16" height="16" rx="3" fill="#6f8c83"/><text x="268" y="70">Supporting skills</text>
+    <rect x="478" y="56" width="16" height="16" rx="3" fill="#a8571e"/><text x="502" y="70">Steps beyond Level 5</text>
+    <g id="levels" text-anchor="middle" font-size="18" fill="#202827">
+      <text x="640" y="124" font-weight="bold" font-size="22">1</text><text x="640" y="150">Follow</text>
+      <text x="780" y="124" font-weight="bold" font-size="22">2</text><text x="780" y="150">Assist</text>
+      <text x="920" y="124" font-weight="bold" font-size="22">3</text><text x="920" y="150">Apply</text>
+      <text x="1060" y="124" font-weight="bold" font-size="22">4</text><text x="1060" y="150">Enable</text>
+      <text x="1200" y="124" font-weight="bold" font-size="22">5</text><text x="1200" y="150">Ensure,</text><text x="1200" y="172">advise</text>
+      <text x="1340" y="124" font-weight="bold" font-size="22">6</text><text x="1340" y="150">Initiate,</text><text x="1340" y="172">influence</text>
+      <text x="1480" y="124" font-weight="bold" font-size="22">7</text><text x="1480" y="150">Set strategy,</text><text x="1480" y="172">inspire, mobilize</text>
+    </g>
+    <text x="20" y="180" font-weight="bold">Skill</text>
+    <path d="M640 196 V824 M780 196 V824 M920 196 V824 M1060 196 V824 M1200 196 V824 M1340 196 V824 M1480 196 V824" fill="none" stroke="#dfe5e2"/>
+    <path d="M20 196 H1590 M20 824 H1590" fill="none" stroke="#97a59f"/>
+    <g id="skills">
+    <text x="20" y="234" font-weight="bold" fill="#52655e">Core data skills</text>
+    <a href="https://sfia-online.org/en/sfia-9/skills/data-modelling-and-design"><text x="40" y="274">Data modeling and design</text></a><rect x="758" y="259" width="464" height="18" rx="4" fill="#21574c"/>
+    <a href="https://sfia-online.org/en/sfia-9/skills/database-design"><text x="40" y="314">Database design</text></a><rect x="758" y="299" width="464" height="18" rx="4" fill="#21574c"/>
+    <a href="https://sfia-online.org/en/sfia-9/skills/database-administration"><text x="40" y="354">Database administration</text></a><rect x="758" y="339" width="464" height="18" rx="4" fill="#21574c"/>
+    <a href="https://sfia-online.org/en/sfia-9/skills/data-management"><text x="40" y="394">Data management</text></a><rect x="758" y="379" width="464" height="18" rx="4" fill="#21574c"/><rect x="1318" y="379" width="44" height="18" rx="4" fill="#a8571e"/>
+    <text x="20" y="438" font-weight="bold" fill="#52655e">Supporting skills</text>
+    <a href="https://sfia-online.org/en/sfia-9/skills/identity-and-access-management"><text x="40" y="478">Identity and access management</text></a><rect x="618" y="463" width="744" height="18" rx="4" fill="#6f8c83"/>
+    <a href="https://sfia-online.org/en/sfia-9/skills/programming-software-development"><text x="40" y="518">Programming/software development</text></a><rect x="758" y="503" width="604" height="18" rx="4" fill="#6f8c83"/>
+    <a href="https://sfia-online.org/en/sfia-9/skills/change-control"><text x="40" y="558">Change control</text></a><rect x="758" y="543" width="604" height="18" rx="4" fill="#6f8c83"/>
+    <a href="https://sfia-online.org/en/sfia-9/skills/deployment"><text x="40" y="598">Deployment</text></a><rect x="758" y="583" width="604" height="18" rx="4" fill="#6f8c83"/>
+    <a href="https://sfia-online.org/en/sfia-9/skills/incident-management"><text x="40" y="638">Incident management</text></a><rect x="618" y="623" width="744" height="18" rx="4" fill="#6f8c83"/>
+    <a href="https://sfia-online.org/en/sfia-9/skills/problem-management"><text x="40" y="678">Problem management</text></a><rect x="758" y="663" width="464" height="18" rx="4" fill="#6f8c83"/>
+    <text x="20" y="722" font-weight="bold" fill="#52655e">Steps beyond Level 5</text>
+    <a href="https://sfia-online.org/en/sfia-9/skills/solution-architecture"><text x="40" y="762">Solution architecture</text></a><rect x="1038" y="747" width="324" height="18" rx="4" fill="#a8571e"/>
+    <a href="https://sfia-online.org/en/sfia-9/skills/enterprise-and-business-architecture"><text x="40" y="802">Enterprise and business architecture</text></a><rect x="1178" y="787" width="324" height="18" rx="4" fill="#a8571e"/>
+    </g>
+    <path d="M1270 196 V830" fill="none" stroke="#52655e" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="1270" y="858" text-anchor="middle">Design and administration stop at Level 5</text>
+    <text x="20" y="894" fill="#52655e">Supporting skills reach Level 6 in their own fields, not as DBA growth paths.</text>
+  </g>
+</svg>

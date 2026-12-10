@@ -3,6 +3,7 @@ Audit blog posts for non-ASCII characters.
 - Reports each occurrence with file, line, char, and Unicode name.
 - Auto-replaces horizontal ellipsis U+2026 (…) with ...
 - Auto-replaces left/right single/double curly quotes with straight equivalents.
+- Letters (e.g. accented characters in people's names) are allowed and not reported.
 - Everything else is reported but left alone for human review.
 
 Usage:
@@ -44,7 +45,8 @@ for filepath in blog_files:
 
     for lineno, line in enumerate(lines, 1):
         for col, ch in enumerate(line, 1):
-            if ord(ch) > 127:
+            # Accented and other non-ASCII letters are allowed (people's names).
+            if ord(ch) > 127 and not unicodedata.category(ch).startswith("L"):
                 name = unicodedata.name(ch, f"U+{ord(ch):04X}")
                 auto = AUTO_REPLACE.get(ch)
                 file_issues.append((lineno, col, ch, name, auto))

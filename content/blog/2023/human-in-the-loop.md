@@ -33,7 +33,7 @@ Accusing someone of fraud is serious. It could end a career, freeze an account, 
 
 ## The Speed Objection
 
-The speed objection is real: requiring a human in every decision loop slows things down and doesn't scale. That's true, and for low-risk, high-volume decisions ... spam filtering, content recommendations, inventory reordering ... full automation is the right call.
+The speed objection is real: requiring a human in every decision loop slows things down and doesn't scale. That's true. For low-risk, high-volume decisions ... spam filtering, content recommendations, inventory reordering ... full automation is the right call.
 
 But when there are real risks to people, we need to have a human in the loop. Nuclear weapon launch procedures require multiple humans precisely because the consequences are irreversible. The same reasoning applies to any AI decision that could materially harm a person: flag someone as a fraud risk, add them to a no-fly list, or freeze their access to financial services. Speed is not a defense when being wrong causes real harm.
 
@@ -64,3 +64,7 @@ The most essential principle in the document is listed last:
 - [AI and Micro-directives - Jon Penney, Schneier on Security](https://www.schneier.com/blog/archives/2023/07/ai-and-microdirectives.html) - the legal risks of AI-based enforcement
 - [Principles for Responsible Algorithmic Systems - ACM](https://www.acm.org/binaries/content/assets/public-policy/ustpc-approved-generative-ai-principles) - governance framework for algorithmic accountability
 - [Where the Collapsed Lifecycle Breaks](/blog/2026/collapsed-lifecycle/) - why automated deployment pipelines still need a human accountable for what ships to production systems that store state
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

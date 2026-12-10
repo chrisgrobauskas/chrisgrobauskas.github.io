@@ -1,0 +1,212 @@
+{
+  "source": "LinkedIn via Kaggle v13",
+  "sha256": "4890ecccfdbd6b7ec0e57af6012cae2e960ba74c10702f5957be365469acc7a4",
+  "seed": 20261201,
+  "per_cell_cap": 20,
+  "window_words": 25,
+  "classifier": "labels assigned by an AI coding assistant, not yet reviewed by the author",
+  "rubric": "Read the ~25-word window around the first regex match. RELEVANT: the matched term describes work, tools or responsibilities of the advertised job in that theme (for example, recovery means restoring data or systems; security means securing systems, data or access; monitoring means watching systems, jobs or data; reporting means producing or supporting reports or BI; a pipeline is a data or deployment pipeline). Required or preferred skills count. NOT: the match is boilerplate or unrelated to the job's work, such as Social Security, job security, security clearance as a hiring condition, 'privilege to join', cost or revenue recovery, EEO or benefits text, company or client descriptions, sales or talent pipelines, or another team's work. When the window alone is ambiguous, label NOT.",
+  "themes": {
+    "Backup and recovery": "backup|back-up|restore|recovery",
+    "High availability and DR": "high availability|disaster recovery|failover|\\bha\\b|\\bdr\\b",
+    "Patching and upgrades": "\\bpatch|upgrade",
+    "Database security and access": "security|access control|privilege|permission|\\bgrants?\\b",
+    "Performance tuning": "tuning|query optimi|execution plan|\\bindex",
+    "Monitoring": "monitor",
+    "Data modeling and schema": "data model|schema",
+    "Pipelines": "pipeline",
+    "ETL / ELT": "\\betl\\b|\\belt\\b",
+    "Spark, Databricks, Snowflake": "\\bspark\\b|databricks|snowflake",
+    "Analytics and reporting": "analytic|business intelligence|\\bbi\\b|reporting|dashboard",
+    "Python": "\\bpython\\b"
+  },
+  "precision": {
+    "Backup and recovery": {
+      "Database Administrator": {
+        "sampled": 20,
+        "relevant": 20,
+        "not_relevant": 0
+      },
+      "Data Engineer": {
+        "sampled": 5,
+        "relevant": 3,
+        "not_relevant": 2
+      }
+    },
+    "High availability and DR": {
+      "Database Administrator": {
+        "sampled": 20,
+        "relevant": 19,
+        "not_relevant": 1
+      },
+      "Data Engineer": {
+        "sampled": 9,
+        "relevant": 9,
+        "not_relevant": 0
+      }
+    },
+    "Patching and upgrades": {
+      "Database Administrator": {
+        "sampled": 20,
+        "relevant": 20,
+        "not_relevant": 0
+      },
+      "Data Engineer": {
+        "sampled": 4,
+        "relevant": 3,
+        "not_relevant": 1
+      }
+    },
+    "Database security and access": {
+      "Database Administrator": {
+        "sampled": 20,
+        "relevant": 18,
+        "not_relevant": 2
+      },
+      "Data Engineer": {
+        "sampled": 20,
+        "relevant": 15,
+        "not_relevant": 5
+      }
+    },
+    "Performance tuning": {
+      "Database Administrator": {
+        "sampled": 20,
+        "relevant": 19,
+        "not_relevant": 1
+      },
+      "Data Engineer": {
+        "sampled": 20,
+        "relevant": 20,
+        "not_relevant": 0
+      }
+    },
+    "Monitoring": {
+      "Database Administrator": {
+        "sampled": 20,
+        "relevant": 19,
+        "not_relevant": 1
+      },
+      "Data Engineer": {
+        "sampled": 20,
+        "relevant": 18,
+        "not_relevant": 2
+      }
+    },
+    "Data modeling and schema": {
+      "Database Administrator": {
+        "sampled": 20,
+        "relevant": 20,
+        "not_relevant": 0
+      },
+      "Data Engineer": {
+        "sampled": 20,
+        "relevant": 20,
+        "not_relevant": 0
+      }
+    },
+    "Pipelines": {
+      "Database Administrator": {
+        "sampled": 3,
+        "relevant": 3,
+        "not_relevant": 0
+      },
+      "Data Engineer": {
+        "sampled": 20,
+        "relevant": 19,
+        "not_relevant": 1
+      }
+    },
+    "ETL / ELT": {
+      "Database Administrator": {
+        "sampled": 12,
+        "relevant": 12,
+        "not_relevant": 0
+      },
+      "Data Engineer": {
+        "sampled": 20,
+        "relevant": 20,
+        "not_relevant": 0
+      }
+    },
+    "Spark, Databricks, Snowflake": {
+      "Database Administrator": {
+        "sampled": 6,
+        "relevant": 6,
+        "not_relevant": 0
+      },
+      "Data Engineer": {
+        "sampled": 20,
+        "relevant": 20,
+        "not_relevant": 0
+      }
+    },
+    "Analytics and reporting": {
+      "Database Administrator": {
+        "sampled": 20,
+        "relevant": 8,
+        "not_relevant": 12
+      },
+      "Data Engineer": {
+        "sampled": 20,
+        "relevant": 16,
+        "not_relevant": 4
+      }
+    },
+    "Python": {
+      "Database Administrator": {
+        "sampled": 20,
+        "relevant": 20,
+        "not_relevant": 0
+      },
+      "Data Engineer": {
+        "sampled": 20,
+        "relevant": 20,
+        "not_relevant": 0
+      }
+    }
+  },
+  "platform_patterns": {
+    "Db2": "\\bdb2\\b|\\budb\\b",
+    "Mainframe or z/OS": "mainframe|z/os|\\bzos\\b",
+    "Oracle": "oracle",
+    "SQL Server": "sql server|mssql",
+    "PostgreSQL": "postgres",
+    "MySQL": "mysql"
+  },
+  "platform_coverage": {
+    "Database Administrator": {
+      "n": 154,
+      "mentions": {
+        "Db2": 11,
+        "Mainframe or z/OS": 7,
+        "Oracle": 57,
+        "SQL Server": 54,
+        "PostgreSQL": 28,
+        "MySQL": 14
+      }
+    },
+    "Database Engineer": {
+      "n": 16,
+      "mentions": {
+        "Db2": 4,
+        "Mainframe or z/OS": 0,
+        "Oracle": 7,
+        "SQL Server": 7,
+        "PostgreSQL": 5,
+        "MySQL": 5
+      }
+    },
+    "Data Engineer": {
+      "n": 277,
+      "mentions": {
+        "Db2": 1,
+        "Mainframe or z/OS": 0,
+        "Oracle": 17,
+        "SQL Server": 34,
+        "PostgreSQL": 27,
+        "MySQL": 17
+      }
+    }
+  }
+}

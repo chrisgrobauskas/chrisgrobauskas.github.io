@@ -9,6 +9,11 @@ on:
   # Allow manual trigger from the Actions tab
   workflow_dispatch:
 
+  # Daily rebuild so future-dated posts go live on their date
+  # (Hugo skips future-dated pages). 10:17 UTC (early morning in the US); off the hour to avoid queue delays.
+  schedule:
+    - cron: "17 10 * * *"
+
 # Allow only one concurrent deployment
 concurrency:
   group: pages

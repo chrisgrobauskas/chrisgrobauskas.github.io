@@ -17,7 +17,7 @@ tags:
 
 In 1944, British codebreakers at Bletchley Park faced a problem: they needed to crack the Lorenz cipher faster than existing methods allowed. A [GCHQ retrospective](https://www.gchq.gov.uk/news/colossus-80) describes how a memo proposed two competing approaches. One was incremental. The other, Colossus, was called a "much more ambitious scheme" ... the first digital computer. The recommendation was to pursue both.
 
-That decision preserved optionality. Colossus succeeded, and its intelligence helped convince Hitler that the Allied invasion would land at Pas de Calais rather than Normandy. If the committee had forced a single bet and chosen the safer option, D-Day might have gone differently.
+That decision preserved optionality. Colossus succeeded. Its intelligence helped convince Hitler that the Allied invasion would land at Pas de Calais rather than Normandy. If the committee had forced a single bet and chosen the safer option, D-Day might have gone differently.
 
 ## When to Keep Two Options Alive
 
@@ -40,3 +40,7 @@ Three questions to decide whether the Colossus Bet applies:
 ## Links
 
 - [GCHQ - Colossus at 80](https://www.gchq.gov.uk/news/colossus-80) - GCHQ retrospective on the decision to pursue both approaches
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

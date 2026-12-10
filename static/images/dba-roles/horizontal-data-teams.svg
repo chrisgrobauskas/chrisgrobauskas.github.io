@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="382" viewBox="0 0 700 382" role="img" aria-labelledby="title desc">
+  <title id="title">Two domains, one shared platform</title>
+  <desc id="desc">Architects guide both domains. Products A to C work with shipping DBAs; products D to F work with billing DBAs. Product teams own behavior and domain DBAs support the data model. An enterprise DBA team owns standards, compliance, and enterprise database work, supports small domains, and runs the DBA guild. Product teams and DBAs use platform services directly.</desc>
+  <rect width="100%" height="100%" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#202827">
+    <text x="12" y="30" font-size="23">Two domains, one shared platform</text>
+    <g font-weight="bold">
+      <text x="12" y="69">Who does the work?</text>
+      <text x="228" y="69">Shipping</text><text x="472" y="69">Billing</text>
+    </g>
+    <path d="M12 80 H688 M12 296 H688" stroke="#aab7b2"/>
+    <text x="12" y="108">Architects</text>
+    <text x="228" y="108">Guide system and data design across both domains.</text>
+    <text x="12" y="148">Product teams</text>
+    <text x="228" y="148">A, B, C own shipping</text><text x="228" y="170">application behavior.</text>
+    <text x="472" y="148">D, E, F own billing</text><text x="472" y="170">application behavior.</text>
+    <text x="12" y="203">Domain DBAs</text>
+    <text x="228" y="203">One team designs and</text><text x="228" y="225">supports shipping data.</text>
+    <text x="472" y="203">One team designs and</text><text x="472" y="225">supports billing data.</text>
+    <text x="12" y="258">Enterprise DBA team</text>
+    <text x="228" y="258">Standards, compliance, and enterprise database work.</text>
+    <text x="228" y="280">Supports small domains and runs the DBA guild.</text>
+    <text x="12" y="327">Platform team</text>
+    <text x="228" y="327">Provides provisioning, access tooling, and infrastructure.</text>
+    <text x="228" y="350">Product teams and DBAs use these services directly.</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "fetched_at": "2026-11-22T13:41:23+00:00",
+  "pattern": "\\bdata",
+  "sources": {
+    "onet": {
+      "release": "31.0",
+      "url": "https://www.onetcenter.org/database.html",
+      "license": "CC BY 4.0",
+      "occupations_scanned": 1016,
+      "roles": 71
+    },
+    "esco": {
+      "api": "https://ec.europa.eu/esco/api",
+      "method": "all occupations paged; preferred and alternative labels checked",
+      "occupations_scanned": 2942,
+      "license": "ESCO, European Commission; reuse with attribution",
+      "roles": 30
+    },
+    "sfia": {
+      "version": "SFIA 9",
+      "skills_data": "https://sfia-online.org/en/tools-and-resources/prompt-gallery/data/skills.json/@@download/file",
+      "skills_data_generated": "2025-12-12T09:07:27.014914+00:00",
+      "role_groups_page": "https://sfia-online.org/en/tools-and-resources/standard-industry-skills-profiles/sfia-9-skills-for-role-families-job-titles",
+      "role_groups_scanned": 75,
+      "license": "Copyright SFIA Foundation; personal use permitted, see sfia-online.org licensing terms",
+      "roles": 131
+    }
+  }
+}

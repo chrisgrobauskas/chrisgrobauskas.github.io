@@ -37,7 +37,7 @@ buildDrafts = false
 # ── PaperMod Parameters ──────────────────────────────────────
 [params]
   env = "production"
-  description = "Writing on systems and leadership — and when both have to change."
+  description = "Writing on systems and leadership, and when both have to change."
   author = "Chris Grobauskas"
   defaultTheme = "auto"
   disableThemeToggle = false
@@ -50,16 +50,21 @@ buildDrafts = false
   ShowShareButtons = false
   ShowWordCount = false
   mainSections = ["blog"]
-  images = ["/images/grobauskas-profile-small.jpg"]
+  images = ["/images/grobauskas-profile.jpg"]
 
   [params.label]
     text = "One More Thing!"
     icon = "/favicon.svg"
     iconHeight = 28
 
+  # Theme favicon links. Files are generated from static/favicon.svg;
+  # Safari's pinned-tab icon reuses the SVG.
+  [params.assets]
+    safari_pinned_tab = "/favicon.svg"
+
   [params.homeInfoParams]
     Title = "One More Thing!"
-    Content = "Writing on systems and leadership — and when both have to change."
+    Content = "Writing on systems and leadership, and when both have to change."
 
   [params.profileMode]
     enabled = false

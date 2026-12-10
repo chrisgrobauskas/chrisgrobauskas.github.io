@@ -1,0 +1,42 @@
+group,role_title,framework_titles,article_titles,profiles
+Architecture and design,Data Administrator,Data Administrator; data administrator; Data Administrator (Data Admin),,Data Designer / Modeler
+Architecture and design,Data Architect,Cloud Data Architect; Data Architect; data architect; Enterprise Data Architect; Lead Data Architect; Master Data Architect; Senior Data Architect,,Data Architect / Database Architect
+Architecture and design,Data Modeler,data model designer; Data Modeler; Data modeler; Data Modeling Specialist; Data Modeller; Data Modeller (US: Data Modeler); Data Modelling Specialist,,Data Designer / Modeler
+Architecture and design,Database Architect,Database Architect; database architect; Database Architects,,Data Architect / Database Architect
+Architecture and design,Database Design Analyst,Database Design Analyst,,Data Designer / Modeler
+Architecture and design,Database Design Engineer,database design engineer,,Data Designer / Modeler
+Architecture and design,Database Design Specialist,database design specialist,,Data Designer / Modeler
+Architecture and design,Database Designer,data base designer; data base designers; Database Designer; Database designer; database designer; database designers,,Data Designer / Modeler
+Architecture and design,Database Modeler,Database Modeler,,Data Designer / Modeler
+Database development and engineering,Database Developer,data base developer; data base developers; database coder; Database Developer; Database developer; database developer; database developers; database development engineer; Database Programmer; database programmer,,Database Developer
+Database development and engineering,Database Engineer,Cloud database engineer; Database Engineer,,Database Engineer
+Database administration and platform,Database Administrator,Cloud Database Administrator; Cyber Database Administrator (Cyber DBA); data base administrator; data base administrators; Database Administration Associate; Database Administrator; database administrator; Database Administrator (DBA); Database Administrators; database administrators; Relational Database Administrator; SQL Database Administrator; SQL DBA (Structured Query Language Database Administrator),,Database Administrator (DBA); Database Security Administrator
+Database administration and platform,Database Maintenance Engineer,Database Maintenance Engineer,,Database System Administrator (DBSA) / Database System Programmer
+Database administration and platform,Database Management System Specialist,Database Management System Specialist (DBMS Specialist); DBMS Specialist (Database Management System Specialist),,Database System Administrator (DBSA) / Database System Programmer
+Database administration and platform,Database Support Engineer,Database Support Engineer,,Database System Administrator (DBSA) / Database System Programmer
+Database administration and platform,Database System Administrator,,Database System Administrator,Database System Administrator (DBSA) / Database System Programmer
+Database administration and platform,Database System Programmer,,Database System Programmer,Database System Administrator (DBSA) / Database System Programmer
+"Performance, reliability and recovery",Data Recovery Planner,Data Recovery Planner,,Database Reliability Engineer (DBRE / DBSRE)
+"Performance, reliability and recovery",Database Backup and Recovery Specialist,Database Backup and Recovery Specialist,,Database Reliability Engineer (DBRE / DBSRE)
+"Performance, reliability and recovery",Database Monitoring Specialist,Database Monitoring Specialist,,Database Reliability Engineer (DBRE / DBSRE)
+"Performance, reliability and recovery",Database Optimization Engineer,Database Optimization Engineer,,Database Performance Analyst
+"Performance, reliability and recovery",Database Performance Analyst,Database Performance Analyst,Database Performance Analyst,Database Performance Analyst
+"Performance, reliability and recovery",Database Reliability Engineer,,Database Reliability Engineer; Database Site Reliability Engineer,Database Reliability Engineer (DBRE / DBSRE)
+"Performance, reliability and recovery",Database Troubleshooting Specialist,Database Troubleshooting Specialist,,Database Reliability Engineer (DBRE / DBSRE)
+Security and access,Database Access Manager,Database Access Manager,,Database Security Administrator
+Security and access,Database Security Administrator,Database Security Administrator,,Database Security Administrator
+"Data engineering, integration and movement",Data Engineer,Cloud Data Engineer; Cloud Data engineer; Data Engineer; Data engineer,,Data Engineer
+"Data engineering, integration and movement",Data Integration Architect,Data Integration Architect,,Database integration / migration / replication
+"Data engineering, integration and movement",Data Integration Engineer,Data Integration Engineer,,Database integration / migration / replication
+"Data engineering, integration and movement",Data Integration Specialist,Data Integration Specialist,,Database integration / migration / replication
+"Data engineering, integration and movement",Data Integrator,data integrator,,Database integration / migration / replication
+"Data engineering, integration and movement",Data Migration Engineer,Data Migration Engineer,,Database integration / migration / replication
+"Data engineering, integration and movement",Data Orchestration Engineer,Data Orchestration Engineer,,Data Engineer
+"Data engineering, integration and movement",Data Pipeline Engineer,Data Pipeline Engineer,,Data Engineer
+"Data engineering, integration and movement",Database Integrator,data base integrator; data base integrators; database integrator; database integrators,,Database integration / migration / replication
+"Data engineering, integration and movement",Database Migration Engineer,Database Migration Engineer,,Database integration / migration / replication
+"Data engineering, integration and movement",Database Replication Engineer,Database Replication Engineer,,Database integration / migration / replication
+Data platform and operations,Data Infrastructure Engineer,Data Infrastructure Engineer,,Data Platform / Data Operations Engineer
+Data platform and operations,Data Operations Engineer,Data Operations Engineer; Data operations engineer,,Data Platform / Data Operations Engineer
+Data platform and operations,Data Platform Engineer,Data Platform Engineer,,Data Platform / Data Operations Engineer
+Data platform and operations,Data Production Engineer,Data production engineer,,Data Platform / Data Operations Engineer

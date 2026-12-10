@@ -35,3 +35,7 @@ Test your failure scenarios. Use feature flags. Build on-ramps that preserve the
 - [Feature Toggles - Pete Hodgson, Martin Fowler](https://martinfowler.com/articles/feature-toggles.html) - a practical guide to using feature flags for safe deployments
 - [Reversible and Irreversible Decisions - Farnam Street](https://fs.blog/reversible-irreversible-decisions/) - Jeff Bezos's Type 1 and Type 2 decision framework
 - [Where the Collapsed Lifecycle Breaks](/blog/2026/collapsed-lifecycle/) - the reversibility test applied to AI-driven deployments: code can be rolled back, corrupted data frequently cannot
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.

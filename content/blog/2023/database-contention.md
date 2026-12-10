@@ -6,6 +6,7 @@ date: "2023-12-02"
 updated: "2026-03-07"
 tags:
   - Database
+  - Database Collaboration
   - Teams
 ---
 
@@ -19,11 +20,11 @@ If you haven't already, start with the [Prepare, Investigate, Report](/blog/2023
 
 ## What Causes Contention
 
-The most common cause is application design that doesn't account for how the database manages concurrency. When you hold locks for too long, the database is doing what you asked. Deadlocks are almost always an application design issue, and timeouts normally are too.
+The most common cause is application design that doesn't account for how the database manages concurrency. When you hold locks for too long, the database is doing what you asked. Deadlocks are almost always an application design issue. Timeouts normally are too.
 
 ### Units of Work
 
-The relevant concept is a "unit of work" ... what most of us now just call a transaction. How a transaction begins depends on the database. Some require an explicit `BEGIN`, others (like Db2) start one implicitly at the first SQL statement. Either way, it ends at the commit or rollback, and every lock acquired during that window is held until it does.
+The relevant concept is a "unit of work" ... what most of us now just call a transaction. How a transaction begins depends on the database. Some require an explicit `BEGIN`, others (like Db2) start one implicitly at the first SQL statement. Either way, it ends at the commit or rollback. Every lock acquired during that window is held until it does.
 
 You might not explicitly issue a `BEGIN` if you're using a framework, but the framework will do this on your behalf.
 
@@ -39,9 +40,9 @@ Why does this happen?
 
 - Each API opens its own **database connection** and starts its own **transaction**.
 - Both transactions attempt to acquire locks on the same data, held until **commit**.
-- API #1 can't commit until API #2 returns, and API #2 can't proceed until API #1's lock is released.
+- API #1 can't commit until API #2 returns. API #2 can't proceed until API #1's lock is released.
 
-Situations like this are why poor application design is the first candidate for causing deadlocks or timeouts. There are many variations on this scenario, and most cannot be resolved by your DBA.
+Situations like this are why poor application design is the first candidate for causing deadlocks or timeouts. There are many variations on this scenario. Most cannot be resolved by your DBA.
 
 While your DBA may be able to reduce contention in some situations via indexes or other optimizations, good application design is the only way to reliably avoid contention.
 
@@ -70,7 +71,7 @@ Because the individuals with knowledge of how triggers and routines work are fre
 
 This is also an organizational problem. When more than one team owns business logic spread across multiple application layers, different teams will have different priorities and knowledge about your system. A trigger written by a DBA team to enforce a business rule may silently conflict with a change made by a product team that had no visibility into it.
 
-Your DBA and product teams will likely have different release cadences, priorities, and understanding. DBAs are not experts on business rules and will take guidance from product teams on what to implement, but product teams are not database experts and may not understand the side effects of what they are requesting. While this is workable through discussions, it will take more work for both teams to understand the context and consequences of changes.
+Your DBA and product teams will likely have different release cadences, priorities, and understanding. DBAs are not experts on business rules and will take guidance from product teams on what to implement. But product teams are not database experts and may not understand the side effects of what they are requesting. While this is workable through discussions, it will take more work for both teams to understand the context and consequences of changes.
 
 > A trigger written by a DBA team and a change made by a product team can conflict silently. Neither team did anything wrong. The system just wasn't designed for shared ownership of business logic.
 
@@ -99,3 +100,7 @@ The same information that helps you diagnose the problem helps your DBA start in
 - [Feedly Top Database Blogs](https://feedly.com/i/top/database-blogs) - curated list of database engineering blogs
 - [Use The Index, Luke!](https://use-the-index-luke.com/) - practical indexing and query performance guidance
 - [PostgreSQL EXPLAIN](https://www.postgresql.org/docs/current/using-explain.html) - how to inspect query plans
+
+**Disclosure:** Generative AI tools were used to edit this article. The author has reviewed the final copy and takes full responsibility for its content.
+
+**Disclaimer:** This article is based on my _personal_ observations. The views are my own, not those of my employer.
