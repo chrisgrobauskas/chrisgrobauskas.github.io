@@ -3,13 +3,16 @@ title: "AI, CSS, and Accessibility"
 description: "AI-generated CSS can fail basic accessibility standards. Specific inputs and explicit constraints produce better results."
 author: "Chris Grobauskas"
 date: "2025-06-26"
-updated: "2026-02-27"
+updated: "2026-12-10"
 tags:
   - Accessibility
   - CSS
   - AI
   - GenAI
 ---
+
+> [!NOTE] Update (December 2026)
+> This post reflects 2025 tooling. Models have improved since then. You can also have an agent run automated accessibility checks, like axe or Lighthouse, as part of its own loop. A human still needs to know what a passing result means.
 
 I used GitHub Copilot to help create a custom dark theme for a MkDocs Material site. Copilot did a good job interpreting CSS selectors (the rules that target specific HTML elements for styling), but the resulting theme's accessibility was poor. Even when I nudged it toward better choices, some text ended up barely readable with low contrast to the background.
 

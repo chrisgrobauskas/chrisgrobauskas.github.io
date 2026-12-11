@@ -3,7 +3,7 @@ title: "The GenAI Arc"
 description: "GenAI follows the same democratization arc as 4GLs and SQL, but the blast radius is larger. The promise and the threat are both real."
 author: "Chris Grobauskas"
 date: "2025-06-16"
-updated: "2026-02-27"
+updated: "2026-12-10"
 tags:
   - Coding
   - AI
@@ -12,6 +12,9 @@ tags:
   - Security
   - Risk
 ---
+
+> [!NOTE] Update (December 2026)
+> Sandboxing has come a long way since I wrote this. Coding agents now commonly run their tools in containers or CI sandboxes, even when the model runs elsewhere. Limiting what an agent can reach still matters most.
 
 SQL changed everything with one idea: describe what you want, not how to get it.
 
