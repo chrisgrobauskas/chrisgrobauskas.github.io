@@ -61,7 +61,7 @@ If the directory structure changes, update the scripts, this file, and the site 
 
 ## Writing rules
 
-- Blockquotes are for key takeaways only.
+- Blockquotes are for key takeaways only. Callouts (`> [!NOTE] Title`) are for notes like dated updates; see the site guide.
 - No em or en dashes in prose.
 - Avoid run-on sentences. Split two full sentences joined by ", and". Split chains of three or more full sentences or long clauses too. Short ", but" contrasts and ", so" cause-and-effect pairs are fine.
 - Capitalize "Mainframe", "Internet", and "Cloud" when they mean the platform or network.

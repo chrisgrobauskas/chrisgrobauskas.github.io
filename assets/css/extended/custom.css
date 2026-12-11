@@ -234,6 +234,29 @@ h1.post-title,
   max-width: 72ch;
 }
 
+/* ── Callouts (> [!NOTE] Title) ────────────────────────────────
+   Rendered by layouts/_default/_markup/render-blockquote.html.
+   Distinct from blockquotes, which are for key takeaways. */
+.post-content .callout {
+  max-width: 72ch;
+  margin: 0 0 var(--gap);
+  padding: 0.9rem 1.1rem;
+  background: var(--entry);
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+.post-content .callout-title {
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+  color: var(--heading);
+}
+
+.post-content .callout > p:last-child {
+  margin-bottom: 0;
+}
+
 .post-content em {
   font-style: italic;
   font-weight: 500;

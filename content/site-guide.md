@@ -171,6 +171,7 @@ What goes in `## Links`, in this order:
 - Put long platform-specific detail (such as Db2 utility steps) in a `<details>` block with a `<summary>` line, after a short plain-language version in the text. Leave a blank line after `<summary>` and before `</details>` so the Markdown inside renders. The block is styled in `custom.css`.
 - Avoid run-on sentences. Split two full sentences joined by ", and". Split chains of three or more full sentences or long clauses too. Short ", but" contrasts and ", so" cause-and-effect pairs are fine.
 - Use blockquotes for takeaways only. Examples, caveats, and definitions go in plain text; give a long example (like a sample job ad) its own small heading instead.
+- For a callout, such as a dated update note at the top of a post, use GitHub alert syntax: `> [!NOTE] Update (Month YYYY)` on the first line, then the text on `>` lines. The title is optional. `layouts/_default/_markup/render-blockquote.html` renders it as a boxed note, styled in `custom.css`. Plain blockquotes are unaffected.
 - Update this guide if structure, scripts, or route behavior changes.
 
 ## Style Review Sandbox
@@ -222,6 +223,11 @@ Inline code example: `hugo server -D`
 > This is a blockquote for spacing, border, and contrast checks.
 >
 > It can span multiple lines.
+
+### Callout
+
+> [!NOTE] Callout title
+> This is a callout for spacing, border, and contrast checks.
 
 ### Horizontal rule
 

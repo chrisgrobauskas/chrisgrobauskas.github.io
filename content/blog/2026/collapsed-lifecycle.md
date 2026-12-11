@@ -3,6 +3,7 @@ title: "Where the Collapsed Lifecycle Breaks"
 description: "AI agents are collapsing the SDLC for code. But most deployments immediately affect state, opening a corruption window that no deployment strategy closes."
 author: "Chris Grobauskas"
 date: "2026-03-07"
+updated: "2026-12-10"
 tags:
   - AI
   - GenAI
@@ -11,6 +12,11 @@ tags:
   - Data Recovery
   - Automation
 ---
+
+> [!NOTE] Update (December 2026)
+> I find tremendous value in AI as a tool in development workflows. I think the industry has fundamentally changed. The view I caution against below isn't wrong.
+>
+> I still value protecting data in production systems. But after this year, I'm still figuring out how best to do that. Our guardrails haven't caught up enough to make things fully "safe."
 
 Boris Tane argues in [The Software Development Lifecycle is Dead](https://boristane.com/blog/the-software-development-lifecycle-is-dead/) that AI agents have collapsed the traditional staged software development lifecycle (SDLC) into a single intent-build-observe loop, and that the classic lifecycle is dead.
 

@@ -1,0 +1,12 @@
+{{- /* Callouts use GitHub alert syntax: > [!NOTE] Optional title
+     Plain blockquotes (key takeaways) render as usual. */ -}}
+{{- if eq .Type "alert" -}}
+<aside class="callout callout-{{ .AlertType }}" role="note">
+  <p class="callout-title">{{ with .AlertTitle }}{{ . }}{{ else }}{{ .AlertType | title }}{{ end }}</p>
+  {{ .Text }}
+</aside>
+{{- else -}}
+<blockquote>
+  {{ .Text }}
+</blockquote>
+{{- end -}}
