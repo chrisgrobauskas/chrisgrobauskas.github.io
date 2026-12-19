@@ -7,7 +7,7 @@ layout: "single"
 ShowToc: false
 ---
 
-I work across system architecture, data, and modernization, drawing on 25 years of experience across Mainframe, Linux, and AWS (Amazon Web Services). Over that time, I've worked as a software developer, team lead, sysadmin, database administrator, data engineer, and production support specialist. In large organizations, the hats you wear often do not align with your title.
+I work across system architecture, data, and modernization, drawing on 26 years of experience across Mainframe, Linux, and AWS (Amazon Web Services). Over that time, I've worked as a software developer, team lead, sysadmin, database administrator, data engineer, and production support specialist. In large organizations, the hats you wear often do not align with your title.
 
 For nearly a decade, I served on the architecture design team for one of the largest Property and Casualty (P&C) claim systems in the industry. It was a large distributed system with its own screen presentation layer, transaction manager, remote procedure call libraries, and data movement framework. I led the architecture, data movement, and application security teams and owned the code for those components.
 
