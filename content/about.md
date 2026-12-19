@@ -21,7 +21,7 @@ I write about what I've learned along the way: system design, modernization, AI-
 
 When the writing touches leadership, it comes from both sides. I spent years leading informally before making a mid-career move into formal tech leadership, which answered some questions and raised entirely different ones.
 
-I also hold a Chartered Financial Consultant (ChFC®) designation from The American College. It's a different discipline, but it sharpened how I think about risk and business outcomes.
+I also hold a Chartered Financial Consultant (ChFC®) designation from The American College of Financial Services. It's a different discipline, but it sharpened how I think about risk and business outcomes.
 
 <br><br><br><br>
 _Note: The blog title comes from a running joke ... some folks call me [Columbo](https://en.wikipedia.org/wiki/Columbo_%28character%29) because I always come back with "just one more thing."_
