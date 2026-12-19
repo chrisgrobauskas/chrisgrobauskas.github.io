@@ -9,7 +9,7 @@ ShowToc: false
 
 ## Professional Profile
 
-> Technology engineer with 26 years on one of the largest Property and Casualty (P&C) claim systems in the world, leading and building through three platform generations and three major migrations. My background spans development, data, infrastructure, and architecture. I helped sunset a distributed HP-UX platform, and I'm now modernizing a large JEE enterprise system backed by mainframe Db2.
+> Technology engineer with 26 years on one of the largest Property and Casualty (P&C) claim systems in the world, leading and building through three platform generations and three major migrations. My background spans development, data, infrastructure, and architecture. I helped sunset a distributed HP-UX platform, and I'm now modernizing a large JEE enterprise system backed by Mainframe Db2.
 > 
 > I set data strategy, sequence migrations to business outcomes, and turn deep system knowledge into maps, practices, and tools other engineers can use.
 
@@ -19,12 +19,12 @@ ShowToc: false
 
 #### Senior Technology Engineer · 2024 - Present
 
-First formal technical leadership role. Technical leader on the claim system modernization, setting technical direction across the claims organization and influencing enterprise mainframe strategy.
+First formal technical leadership role. Technical leader on the claim system modernization, setting technical direction across the claims organization and influencing enterprise Mainframe strategy.
 
 - Co-lead data modernization across the entire claims organization (100 teams) and serve on the core team driving modernization beyond it: set the data strategy for migrating business-critical claim data while core systems stay in production, and align teams on sequencing and dependencies to reduce migration risk.
 - Helped stand up a new quality engineering team: partnered with senior leaders to define its initial mandate and testing strategy to support both routine releases and the shift toward agent-driven development.
 - Run experiments, proofs of concept, and product evaluations, including hands-on development with AI coding agents (Claude Code, Codex, GitHub Copilot) using tests and review as guardrails. Results inform tradeoff decisions for senior leadership and shape other teams' research into agentic development and modernization.
-- Selected for an enterprise virtual team that evaluates and prioritizes mainframe modernization initiatives, contributing cross-platform depth to assess feasibility and risk.
+- Selected for an enterprise virtual team that evaluates and prioritizes Mainframe modernization initiatives, contributing cross-platform depth to assess feasibility and risk.
 - Drove high availability, performance, and operational readiness improvements across the production claim system, including serving as a technical consultant on a WebSphere 8.5 to Liberty migration.
 - Led incident response for major production outages, coordinating multiple teams to restore service quickly and driving follow-up fixes to prevent recurrence.
 - Develop engineers and emerging technical leaders across teams outside my reporting line: bring new engineers up to speed with system and data overviews, and share lessons from past migrations with application and architecture teams.
