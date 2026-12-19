@@ -82,7 +82,7 @@ First formal technical leadership role. Technical leader on the claim system mod
 
 ## Education
 
-### The American College, Bryn Mawr, Pennsylvania · 2010
+### The American College of Financial Services, Bryn Mawr, Pennsylvania · 2010
 
 - Chartered Financial Consultant (ChFC)
 
