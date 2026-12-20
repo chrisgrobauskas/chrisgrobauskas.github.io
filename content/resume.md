@@ -39,7 +39,7 @@ First formal technical leadership role. Technical leader on the claim system mod
 - Implemented GitLab CI pipelines and Flyway to automate DDL deployment for Aurora Postgres, so every environment got the same DDL the same way.
 - Led diagnosis of complex production issues spanning application, data, and infrastructure boundaries, and turned findings into lasting fixes.
 - Mentored other engineers and led technical discussions across the team.
-- Presented at area, guild, and cloud summit meetings to share knowledge and best practices.
+- Presented at area, guild, and Cloud summit meetings to share knowledge and best practices.
 
 #### Data Analyst - Database Administrator · 2016 - 2022
 
